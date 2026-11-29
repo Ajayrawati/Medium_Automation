@@ -1,0 +1,81 @@
+{
+  "topic": "Https Item Points",
+  "topic_key": "https-item-points",
+  "confidence": 85.6,
+  "score_breakdown": {
+    "source_quality": 65.65,
+    "corroboration": 100.0,
+    "recency": 79.52,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 95.6,
+  "evidence": [
+    {
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "publisher": "pdfbop.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-29T15:37:46.818931+00:00"
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "publisher": "twitter.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-29T15:37:47.492022+00:00"
+    },
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "publisher": "pequalnp.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-29T15:37:47.837930+00:00"
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "publisher": "shkspr.mobi",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-29T15:37:48.546142+00:00"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "publisher": "github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-29T15:37:49.094964+00:00"
+    },
+    {
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "publisher": "danilafe.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-11-29T15:37:49.279723+00:00"
+    }
+  ]
+}

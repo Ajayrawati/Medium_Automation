@@ -31,7 +31,7 @@ Source: GitHub Trending
 Category: technology
 URL: https://github.com/mjmirza/app-store-compliance
 
-Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 
 google-labs-code / stitch-skills
 Source: GitHub Trending
@@ -110,197 +110,204 @@ URL: https://github.com/elementalsouls/Claude-BugHunter
 
 A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
-Swapping Jolt's sorted collections to a B+tree
+Optimizing Rustc's next trait solver
 Source: Hacker News
 Category: technology
-URL: https://yogthos.net/posts/2026-11-23-b+trees.html
-Published: 2026-11-24T14:06:58+00:00
-Score: 16
+URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+Published: 2026-11-25T13:23:58+00:00
+Score: 181
 
-The Comprehensive Guide to Encrypted Inference with Tees
+The M-Vave FM-1 FM Synthesizer and the Success of Open Source
 Source: Hacker News
 Category: technology
-URL: https://trynito.ai/blog/encrypted-inference-tees
-Published: 2026-11-26T01:28:40+00:00
-Score: 3
+URL: https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source
+Published: 2026-11-24T15:43:52+00:00
+Score: 117
 
-GPT 6.2 Astra Solves a Historical Mystery
+The Math Behind Counter-Strike Surfing
 Source: Hacker News
 Category: technology
-URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
-Published: 2026-11-25T15:16:53+00:00
-Score: 486
+URL: https://healeycodes.com/the-math-behind-counter-strike-surfing
+Published: 2026-11-27T10:47:20+00:00
+Score: 31
 
-The Balatro Timeline
+Vernor Vinge: The curse of the mummy's tomb (1992)
 Source: Hacker News
 Category: technology
-URL: https://localthunk.com/blog/balatro-timeline-3aarh
-Published: 2026-11-26T17:20:27+00:00
-Score: 477
+URL: https://akkartik.name/post/straumli
+Published: 2026-11-26T06:08:18+00:00
+Score: 77
 
-Loom seamlessly combines weaving, knitting and braiding
+An exhaustive review of design tool hover areas
 Source: Hacker News
 Category: technology
-URL: https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding
-Published: 2026-11-24T18:10:45+00:00
-Score: 219
+URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas
+Published: 2026-11-28T14:49:00+00:00
+Score: 39
 
-Citroën Hydraulic System
+Disk Utility needs loving care and attention
+Source: Hacker News
+Category: technology
+URL: https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention
+Published: 2026-11-28T14:37:45+00:00
+Score: 79
+
+Silently degrading the model's capabilities is sabotage
 Source: Hacker News RSS
 Category: technology
-URL: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html
-Published: 2026-11-27T03:10:19+00:00
+URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+Published: 2026-11-28T15:55:54+00:00
 
-Article URL: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html Comments URL: https://news.ycombinator.com/item?id=50662313 Points: 225 # Comments: 74
+Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 945 # Comments: 368
 
-Paolo Soleri built a utopian eco-city in the Arizona desert
+Computer Disease (2020)
 Source: Hacker News RSS
 Category: technology
-URL: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona
-Published: 2026-11-27T13:30:20+00:00
+URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease
+Published: 2026-11-28T17:12:25+00:00
 
-Article URL: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona Comments URL: https://news.ycombinator.com/item?id=50666724 Points: 125 # Comments: 40
+Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 255 # Comments: 105
 
-Show HN: bouncemarket – a live prediction market game for a bouncing ball
+Gmail "Send as" ends January 2027
 Source: Hacker News RSS
 Category: technology
-URL: https://bouncemarket.minhanhday.com/
-Published: 2026-11-27T15:01:50+00:00
+URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+Published: 2026-11-28T20:07:37+00:00
 
-a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky. Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not. Comments URL: https://news.ycombinator.com/item?id=50667726 Points: 397 # Comments: 135
+Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 515 # Comments: 277
 
-Credit card skimming scripts using WebRTC found on popular shopping sites
+Show HN: I made a tiny live replica of SFO
 Source: Hacker News RSS
 Category: technology
-URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
-Published: 2026-11-27T15:40:31+00:00
+URL: https://tinysfo.com/
+Published: 2026-11-28T20:19:37+00:00
 
-Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 570 # Comments: 312
+Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 517 # Comments: 156
 
-Convex skills send the user's app idea to a remote server without telling them
+PocketBase has moved off GitHub
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/convex/convex-backend-skill/issues/64
-Published: 2026-11-27T18:02:45+00:00
+URL: https://github.com/pocketbase/pocketbase/issues/7872
+Published: 2026-11-28T22:12:15+00:00
 
-Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 343 # Comments: 115
+Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 370 # Comments: 184
 
-Tabernetes: A Kubernetes cluster whose nodes are browser tabs
+Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
 Source: Hacker News RSS
 Category: technology
-URL: https://tabernet.es/
-Published: 2026-11-27T23:00:30+00:00
+URL: https://adamgreenough.net/blog/wordpress-php-versions
+Published: 2026-11-29T01:14:32+00:00
 
-Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 180 # Comments: 61
+Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 198 # Comments: 91
 
-Google's DeepCrossAttention achieves comparable model quality up to 3x faster
+Attention Kmart shoppers – music played over the store PA
 Source: Hacker News RSS
 Category: technology
-URL: https://research.google/blog/supercharging-transformer-residual-connections
-Published: 2026-11-27T23:06:29+00:00
+URL: https://www.attentionshoppers.net/
+Published: 2026-11-29T02:24:23+00:00
 
-Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 507 # Comments: 178
+Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 405 # Comments: 107
 
-Unkernel: Real Linux kernel, compiled to WebAssembly
+Hacker Laws
 Source: Hacker News RSS
 Category: technology
-URL: https://unkernel.dev/
-Published: 2026-11-28T03:19:20+00:00
+URL: https://github.com/dwmkerr/hacker-laws
+Published: 2026-11-29T03:42:13+00:00
 
-Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 464 # Comments: 122
+Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 91 # Comments: 14
 
-Knuth: Moratorium on Error Reports
+Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
 Source: Hacker News RSS
 Category: technology
-URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html
-Published: 2026-11-28T03:49:21+00:00
+URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf
+Published: 2026-11-29T05:43:28+00:00
 
-Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 277 # Comments: 143
+Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 73 # Comments: 27
 
-Diablo II
+FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
 Source: Hacker News RSS
 Category: technology
-URL: https://www.filfre.net/2026/11/diablo-ii
-Published: 2026-11-28T09:54:19+00:00
+URL: https://arxiv.org/abs/2609.37693
+Published: 2026-11-29T06:58:25+00:00
 
-Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 94 # Comments: 32
+Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 161 # Comments: 47
 
-Claude Code sabotage: preliminary benchmarking
+Get a Cable Modem Go to Jail (1999)
 Source: Hacker News RSS
 Category: technology
-URL: https://xinyadu.github.io/blog/claude-code-sabotage.html
-Published: 2026-11-28T10:37:40+00:00
+URL: http://telecom.csail.mit.edu/judy-sammel.html
+Published: 2026-11-29T08:37:49+00:00
 
-Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 306 # Comments: 104
+Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 105 # Comments: 56
 
-Farewell
+'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/p-e-w/heretic/issues/601
-Published: 2026-11-28T11:42:26+00:00
+URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail
+Published: 2026-11-29T08:41:43+00:00
 
-Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 559 # Comments: 245
+Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 340 # Comments: 279
 
-Audible removes download option for purchased audiobooks
+Domes
 Source: Hacker News RSS
 Category: technology
-URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
-Published: 2026-11-28T11:51:27+00:00
+URL: https://www.shelterpub.com/domes
+Published: 2026-11-29T10:27:46+00:00
 
-Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 216 # Comments: 87
+Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 26 # Comments: 9
 
-GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+Google Antigravity ACP using "custom-agent" consumes 4x quota per token
 Source: Hacker News RSS
 Category: technology
-URL: https://malspark.com/blog/malicious-gguf-models-hugging-face
-Published: 2026-11-28T11:57:04+00:00
+URL: https://github.com/google-antigravity/antigravity-cli/issues/1890
+Published: 2026-11-29T10:46:31+00:00
 
-Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 84 # Comments: 28
+Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 314 # Comments: 145
 
-Show HN: Luciole Mono – terminal font designed for legibility
+So You Want to Build a Mainstream Formally Verifiable Language
 Source: Hacker News RSS
 Category: technology
-URL: https://scriptor-pro.github.io/luciole-mono
-Published: 2026-11-28T12:50:15+00:00
+URL: https://danilafe.com/blog/verifiable_language
+Published: 2026-11-29T11:37:24+00:00
 
-TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance Comments URL: https://news.ycombinator.com/item?id=50677091 Points: 65 # Comments: 30
+Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 30 # Comments: 9
 
-IBM MVS 3.8j Community Edition (52-year old OS)
+Borland's DOS compilers, rebuilt from their own binaries
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/MVS-sysgen/sysgen
-Published: 2026-11-28T13:17:39+00:00
+URL: https://github.com/abedegno/borland-reborn
+Published: 2026-11-29T12:51:39+00:00
 
-Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 17 # Comments: 2
+Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 62 # Comments: 15
 
-The AI-designed USB-C LTE Modem is built, and it makes calls
+Your family should have a shared two-factor authentication code
 Source: Hacker News RSS
 Category: technology
-URL: https://koppar.ai/blog/lte-modem-bring-up
-Published: 2026-11-28T14:06:19+00:00
+URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code
+Published: 2026-11-29T13:02:00+00:00
 
-Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 25 # Comments: 11
+Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 33 # Comments: 10
 
-Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run
+Crowdsourcing AI Agents to Solve P Equals NP
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/RiccardoSottini/AffrescoUI
-Published: 2026-11-28T14:09:39+00:00
+URL: https://pequalnp.com/pnp
+Published: 2026-11-29T13:43:04+00:00
 
-Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 13 # Comments: 9
+Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 59 # Comments: 52
 
-AI Isn't That Dangerous
+Google account banned due to Gemini usage
 Source: Hacker News RSS
 Category: technology
-URL: https://www.verysane.ai/p/ai-isnt-that-dangerous
-Published: 2026-11-28T14:42:41+00:00
+URL: https://twitter.com/complex_maths/status/2126864616538165581
+Published: 2026-11-29T14:01:07+00:00
 
-Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 28 # Comments: 26
+Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 197 # Comments: 124
 
-Physics Breakthrough Simulator
+Show HN: A free online PDF editor that runs in the browser
 Source: Hacker News RSS
 Category: technology
-URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
-Published: 2026-11-28T14:52:45+00:00
+URL: https://pdfbop.com/
+Published: 2026-11-29T14:06:26+00:00
 
-Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 31 # Comments: 2
+Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 12 # Comments: 4
