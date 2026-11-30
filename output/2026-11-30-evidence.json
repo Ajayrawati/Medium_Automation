@@ -1,0 +1,81 @@
+{
+  "topic": "Https Points Item",
+  "topic_key": "https-points-item",
+  "confidence": 87.04,
+  "score_breakdown": {
+    "source_quality": 65.68,
+    "corroboration": 100.0,
+    "recency": 86.67,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.04,
+  "evidence": [
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "publisher": "openai.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:44.718705+00:00"
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1968",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "publisher": "piyh.github.io",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:44.741839+00:00"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "publisher": "scottaaronson.blog",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:44.819182+00:00"
+    },
+    {
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "publisher": "twitter.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:45.228192+00:00"
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "publisher": "careersatdoordash.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:45.306156+00:00"
+    },
+    {
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "publisher": "gentable.ai",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-11-30T19:20:45.530976+00:00"
+    }
+  ]
+}
