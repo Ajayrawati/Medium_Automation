@@ -1,0 +1,81 @@
+{
+  "topic": "Url Points Comments",
+  "topic_key": "url-points-comments",
+  "confidence": 86.49,
+  "score_breakdown": {
+    "source_quality": 65.25,
+    "corroboration": 100.0,
+    "recency": 84.57,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 96.49,
+  "evidence": [
+    {
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "publisher": "www.theguardian.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-04T14:55:49.253072+00:00"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "publisher": "www.reddit.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-04T14:55:49.360205+00:00"
+    },
+    {
+      "title": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "publisher": "teodordermendzhiev.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-04T14:55:49.471951+00:00"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "publisher": "www.melurna.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-04T14:55:49.845869+00:00"
+    },
+    {
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "publisher": "www.gotpqc.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-04T14:55:51.030045+00:00"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "publisher": "www.timdbg.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-04T14:55:51.273255+00:00"
+    }
+  ]
+}
