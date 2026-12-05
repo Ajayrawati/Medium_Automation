@@ -1,0 +1,81 @@
+{
+  "topic": "News.ycombinator.com Url Item",
+  "topic_key": "news.ycombinator.com-url-item",
+  "confidence": 86.64,
+  "score_breakdown": {
+    "source_quality": 65.45,
+    "corroboration": 100.0,
+    "recency": 85.04,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 96.64,
+  "evidence": [
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "publisher": "www.reddit.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-05T15:41:30.951219+00:00"
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "publisher": "www.catpassword.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-05T15:41:31.060648+00:00"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "publisher": "github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-05T15:41:31.497877+00:00"
+    },
+    {
+      "title": "EmuStudio 0.50 \u2013 write and debug code on vintage computers",
+      "url": "https://www.emustudio.net/",
+      "publisher": "www.emustudio.net",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-05T15:41:32.137103+00:00"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "publisher": "www.vulncheck.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-05T15:41:32.396160+00:00"
+    },
+    {
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "publisher": "tornikeo.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-05T15:41:32.516749+00:00"
+    }
+  ]
+}
