@@ -1,0 +1,81 @@
+{
+  "topic": "News.ycombinator.com Url Https",
+  "topic_key": "news.ycombinator.com-url-https",
+  "confidence": 84.68,
+  "score_breakdown": {
+    "source_quality": 65.83,
+    "corroboration": 100.0,
+    "recency": 74.66,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 94.68,
+  "evidence": [
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "publisher": "twitter.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:22.710951+00:00"
+    },
+    {
+      "title": "Show HN: Rootbar \u2013 A bar above the macOS Dock that sorts windows by project",
+      "url": "https://rootbar.app/",
+      "publisher": "rootbar.app",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:22.863872+00:00"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "publisher": "gist.github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:23.058117+00:00"
+    },
+    {
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "publisher": "analogue.press",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:23.208211+00:00"
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "publisher": "www.potluria.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:23.347036+00:00"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "publisher": "tldrdailynews.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-06T15:43:23.678023+00:00"
+    }
+  ]
+}

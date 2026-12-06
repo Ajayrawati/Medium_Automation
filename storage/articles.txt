@@ -1,37 +1,16 @@
+BitterSecurity / Decepticon
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/BitterSecurity/Decepticon
+
+Autonomous Hacking Agent for Red Team
+
 ArnasDon / wacrm
 Source: GitHub Trending
 Category: technology
 URL: https://github.com/ArnasDon/wacrm
 
 Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
-
-VoltAgent / awesome-design-md
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/VoltAgent/awesome-design-md
-
-A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-
-ChromeDevTools / chrome-devtools-mcp
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/ChromeDevTools/chrome-devtools-mcp
-
-Chrome DevTools for coding agents
-
-figma / mcp-server-guide
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/figma/mcp-server-guide
-
-A guide on how to use the Figma MCP server
-
-Alishahryar1 / free-claude-code
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/Alishahryar1/free-claude-code
-
-Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
 thesysdev / openui
 Source: GitHub Trending
@@ -40,41 +19,6 @@ URL: https://github.com/thesysdev/openui
 
 The Open Standard for Generative UI
 
-cursor / plugins
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/cursor/plugins
-
-Cursor plugin specification and official plugins
-
-ggml-org / llama.cpp
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/ggml-org/llama.cpp
-
-LLM inference in C/C++
-
-Niko1221 / Strata
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/Niko1221/Strata
-
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-
-bitcoin / bitcoin
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/bitcoin/bitcoin
-
-Bitcoin Core integration/staging tree
-
-mattpocock / skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/mattpocock/skills
-
-Skills for Real Engineers. Straight from my .agents directory.
-
 unslothai / unsloth
 Source: GitHub Trending
 Category: technology
@@ -82,12 +26,26 @@ URL: https://github.com/unslothai/unsloth
 
 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
-jundot / omlx
+RinDig / icm-architect
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/jundot/omlx
+URL: https://github.com/RinDig/icm-architect
 
-LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+
+debpalash / VoiceStudio
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/debpalash/VoiceStudio
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+ChromeDevTools / chrome-devtools-mcp
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+Chrome DevTools for coding agents
 
 Infisical / infisical
 Source: GitHub Trending
@@ -96,190 +54,237 @@ URL: https://github.com/Infisical/infisical
 
 Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
-How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+jundot / omlx
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/jundot/omlx
+
+LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+andrewyng / openworker
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/andrewyng/openworker
+
+bitcoin / bitcoin
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/bitcoin/bitcoin
+
+Bitcoin Core integration/staging tree
+
+Niko1221 / Strata
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Niko1221/Strata
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism
 Source: Hacker News
 Category: technology
-URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
-Published: 2026-12-04T22:28:51+00:00
-Score: 325
+URL: https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism
+Published: 2026-12-05T21:46:45+00:00
+Score: 4
 
-Making cement in seconds just needs a big microwave
+Making It Easier to Build and Ship Games on Xbox
 Source: Hacker News
 Category: technology
-URL: https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave
-Published: 2026-12-02T00:13:24+00:00
-Score: 72
+URL: https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox
+Published: 2026-12-02T22:04:52+00:00
+Score: 4
 
-Did AI rediscover a cryptographic attack NSA had known since 2015?
+Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming
 Source: Hacker News
 Category: technology
-URL: https://an.dywa.ng/ecc.html
-Published: 2026-12-04T16:00:11+00:00
-Score: 956
+URL: https://www.youtube.com/watch?v=-1AajkwngqM
+Published: 2026-12-04T01:36:36+00:00
+Score: 160
 
-SSA from Bytecode: Imperative Pearl
+Variable-Length Integers in Go
 Source: Hacker News
 Category: technology
-URL: https://bernsteinbear.com/blog/ssa-bytecode
-Published: 2026-12-02T15:40:08+00:00
-Score: 5
+URL: https://kmcd.dev/posts/variable-length-integers
+Published: 2026-12-02T07:25:04+00:00
+Score: 7
 
-My OpenAI Dot made a discovery without me asking
+Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
+Source: Hacker News
+Category: technology
+URL: https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens
+Published: 2026-12-02T13:18:58+00:00
+Score: 100
+
+Snakes can cartwheel, hilarious new slow-motion footage shows
+Source: Hacker News
+Category: technology
+URL: https://www.sciencefocus.com/news/snakes-cartwheel-footage
+Published: 2026-12-01T22:32:34+00:00
+Score: 292
+
+How Hot Are Mitochondria?
+Source: Hacker News
+Category: technology
+URL: https://matthewleighton.substack.com/p/how-hot-are-mitochondria
+Published: 2026-12-01T15:58:51+00:00
+Score: 137
+
+Mistral Vibe: The coding agent for chonky codebases
 Source: Hacker News RSS
 Category: technology
-URL: https://echo.ls/dots-cwc
-Published: 2026-12-05T00:32:42+00:00
+URL: https://mistral.ai/products/vibe
+Published: 2026-12-05T15:38:36+00:00
 
-Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 736 # Comments: 364
+Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 454 # Comments: 154
 
-Make Me a Million-Bench: a benchmark where AIs build companies in the real world
+Joint statement from Anthropic and OpenAI on recent advances in cryptography
 Source: Hacker News RSS
 Category: technology
-URL: https://andonlabs.com/evals/mmm-bench
-Published: 2026-12-05T01:02:50+00:00
+URL: https://www.anthropic.com/news/joint-statement-cryptography
+Published: 2026-12-05T17:22:31+00:00
 
-Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 204 # Comments: 124
+https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1183 # Comments: 785
 
-Tinybrowser: A browser running directly in the browser
+Yes, P-256 is probably cooked
 Source: Hacker News RSS
 Category: technology
-URL: https://tinybrowser.ericc.ch/
-Published: 2026-12-05T01:48:41+00:00
+URL: https://www.int08h.com/post/how-cooked-are-your-keys
+Published: 2026-12-05T17:37:21+00:00
 
-Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 156 # Comments: 58
+Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 373 # Comments: 203
 
-OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
-Published: 2026-12-05T01:56:13+00:00
+URL: https://dreamstation.systems/personal/dkimdebian.html
+Published: 2026-12-05T19:12:56+00:00
 
-https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 233 # Comments: 148
+Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 228 # Comments: 37
 
-What broke when I enabled PQC for Git and SSH
+The need for at least a third mobile OS option
 Source: Hacker News RSS
 Category: technology
-URL: https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f
-Published: 2026-12-05T04:34:53+00:00
+URL: https://blog.ovalerio.net/archives/3359
+Published: 2026-12-05T19:30:07+00:00
 
-Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 171 # Comments: 68
+Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 362 # Comments: 301
 
-BetterSPICE is a free, open-source SPICE circuit simulator
+OpenBridge, a modern standard for industrial UIs
 Source: Hacker News RSS
 Category: technology
-URL: https://bspicesim.com/
-Published: 2026-12-05T04:52:49+00:00
+URL: https://www.openbridge.no/
+Published: 2026-12-05T21:31:51+00:00
 
-Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 184 # Comments: 66
+Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 395 # Comments: 93
 
-FreeHand
+I gave Claude a $100 drone and some instructions
 Source: Hacker News RSS
 Category: technology
-URL: https://microsoft.github.io/FreeHand
-Published: 2026-12-05T05:29:40+00:00
+URL: https://oleksgorpynich.com/blog/claude-drone
+Published: 2026-12-05T23:13:03+00:00
 
-Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 181 # Comments: 92
+Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 272 # Comments: 106
 
-NSA, NIST, and post-quantum cryptography (2022)
+The bitter lesson for agent memory
 Source: Hacker News RSS
 Category: technology
-URL: https://blog.cr.yp.to/20220805-nsa.html
-Published: 2026-12-05T06:29:36+00:00
+URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+Published: 2026-12-06T00:06:28+00:00
 
-Article URL: https://blog.cr.yp.to/20220805-nsa.html Comments URL: https://news.ycombinator.com/item?id=50770896 Points: 165 # Comments: 18
+Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 427 # Comments: 140
 
-Google Play Integrity locks out alternative operating systems
+Linux 7.3 on a stock 4 MB Macintosh Plus
 Source: Hacker News RSS
 Category: technology
-URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
-Published: 2026-12-05T06:44:19+00:00
+URL: https://github.com/ActionRetro/nugget-linux
+Published: 2026-12-06T00:37:45+00:00
 
-Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 500 # Comments: 226
+Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 173 # Comments: 45
 
-California to require businesses to provide customers with human support
+Open Music Theory
 Source: Hacker News RSS
 Category: technology
-URL: https://calmatters.digitaldemocracy.org/bills/b-29278
-Published: 2026-12-05T08:00:58+00:00
+URL: https://viva.pressbooks.pub/openmusictheory
+Published: 2026-12-06T02:03:12+00:00
 
-Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 336 # Comments: 190
+Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 214 # Comments: 69
 
-Attention Costs $100k
+Gaia unveils two-billion-star map of our galaxy and beyond
 Source: Hacker News RSS
 Category: technology
-URL: https://tornikeo.com/your-attention-costs-100k
-Published: 2026-12-05T10:41:53+00:00
+URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+Published: 2026-12-06T02:14:12+00:00
 
-Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 602 # Comments: 285
+Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 259 # Comments: 98
 
-Drop the FFN – A Column Attention Transformer for TinyStories
+MAI Transcribe 2.5: The new frontier of speech recognition
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/jiaminres/drop-the-ffn
-Published: 2026-12-05T12:25:26+00:00
+URL: https://microsoft.ai/news/mai-transcribe-2-5
+Published: 2026-12-06T04:03:56+00:00
 
-Article URL: https://github.com/jiaminres/drop-the-ffn Comments URL: https://news.ycombinator.com/item?id=50772813 Points: 14 # Comments: 1
+Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 322 # Comments: 105
 
-OpenEMR Electronic Health Record Platform Under Siege
+OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
 Source: Hacker News RSS
 Category: technology
-URL: https://www.vulncheck.com/blog/openemr-under-siege
-Published: 2026-12-05T12:37:21+00:00
+URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+Published: 2026-12-06T05:37:18+00:00
 
-Article URL: https://www.vulncheck.com/blog/openemr-under-siege Comments URL: https://news.ycombinator.com/item?id=50772881 Points: 33 # Comments: 0
+Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 307 # Comments: 85
 
-Show HN: Post-quantum secure boot for the ESP32 and Pico 2
+Minisign 2 Is Here
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/microtun/microtun-boot
-Published: 2026-12-05T12:50:49+00:00
+URL: https://00f.net/2026/12/04/minisign2
+Published: 2026-12-06T06:49:14+00:00
 
-Article URL: https://github.com/microtun/microtun-boot Comments URL: https://news.ycombinator.com/item?id=50772972 Points: 24 # Comments: 7
+Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 144 # Comments: 17
 
-OpenSSH: "switch default key type generated to ECDSA NISTP384"
+Intel confirms Hyper-Threading flaw in several CPUs
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
-Published: 2026-12-05T12:51:07+00:00
+URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+Published: 2026-12-06T07:53:47+00:00
 
-Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 132 # Comments: 45
+Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 205 # Comments: 102
 
-OpenAI mcpfs: MCP Filesystem Tools
+Local models are good enough now
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/openai/mcpfs
-Published: 2026-12-05T13:06:08+00:00
+URL: https://www.potluria.com/blog/local-models-are-good-enough-now
+Published: 2026-12-06T12:32:50+00:00
 
-Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 19 # Comments: 6
+Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 162 # Comments: 86
 
-EmuStudio 0.50 – write and debug code on vintage computers
+An Antikythera Field Trip
 Source: Hacker News RSS
 Category: technology
-URL: https://www.emustudio.net/
-Published: 2026-12-05T13:07:21+00:00
+URL: https://analogue.press/p/an-antikythera-field-trip
+Published: 2026-12-06T12:57:20+00:00
 
-Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 7 # Comments: 4
+Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 18 # Comments: 3
 
-Why not rewrite ESLint in Rust?
+LLM UI Smells and How to Avoid Them
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/eslint/eslint/discussions/21626
-Published: 2026-12-05T13:19:55+00:00
+URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+Published: 2026-12-06T13:36:11+00:00
 
-Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 89 # Comments: 81
+Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 134 # Comments: 73
 
-Website where an animated cat generates your password
+Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project
 Source: Hacker News RSS
 Category: technology
-URL: https://www.catpassword.com/
-Published: 2026-12-05T13:49:49+00:00
+URL: https://rootbar.app/
+Published: 2026-12-06T14:23:59+00:00
 
-Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 56 # Comments: 16
+Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 5 # Comments: 1
 
-Claude refuses to share information on Dario Amodei's wife
+OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
 Source: Hacker News RSS
 Category: technology
-URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario
-Published: 2026-12-05T14:04:26+00:00
+URL: https://twitter.com/ns123abc/status/2128911006709457268
+Published: 2026-12-06T14:46:23+00:00
 
-Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 58 # Comments: 20
+Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 11 # Comments: 3
