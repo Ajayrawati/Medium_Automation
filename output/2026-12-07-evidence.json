@@ -1,0 +1,81 @@
+{
+  "topic": "Https News.ycombinator.com Points",
+  "topic_key": "https-news.ycombinator.com-points",
+  "confidence": 87.3,
+  "score_breakdown": {
+    "source_quality": 65.48,
+    "corroboration": 100.0,
+    "recency": 88.27,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.3,
+  "evidence": [
+    {
+      "title": "Security Incident Follow-Up",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "publisher": "hex.pm",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:32.797683+00:00"
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "publisher": "www.thecityreporter.nyc",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:33.045453+00:00"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "publisher": "news.ycombinator.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:33.306005+00:00"
+    },
+    {
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "publisher": "www.runconverge.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:33.450943+00:00"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "publisher": "fig.blue",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:33.800720+00:00"
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "publisher": "blog.yossarian.net",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-07T19:43:33.981298+00:00"
+    }
+  ]
+}

@@ -5,40 +5,19 @@ URL: https://github.com/BitterSecurity/Decepticon
 
 Autonomous Hacking Agent for Red Team
 
-ArnasDon / wacrm
+tt-a1i / archify
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/ArnasDon/wacrm
+URL: https://github.com/tt-a1i/archify
 
-Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
-thesysdev / openui
+avelino / awesome-go
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/thesysdev/openui
+URL: https://github.com/avelino/awesome-go
 
-The Open Standard for Generative UI
-
-unslothai / unsloth
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/unslothai/unsloth
-
-Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-
-RinDig / icm-architect
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/RinDig/icm-architect
-
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-debpalash / VoiceStudio
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/debpalash/VoiceStudio
-
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+A curated list of awesome Go frameworks, libraries and software
 
 ChromeDevTools / chrome-devtools-mcp
 Source: GitHub Trending
@@ -47,12 +26,26 @@ URL: https://github.com/ChromeDevTools/chrome-devtools-mcp
 
 Chrome DevTools for coding agents
 
-Infisical / infisical
+jackwener / OpenCLI
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Infisical/infisical
+URL: https://github.com/jackwener/OpenCLI
 
-Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+Make Any Website into CLI & Use your logged-in browser by AI agent.
+
+flectar / mail
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/flectar/mail
+
+Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+
+lukasz-madon / awesome-remote-job
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/lukasz-madon/awesome-remote-job
+
+A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
 
 jundot / omlx
 Source: GitHub Trending
@@ -61,10 +54,40 @@ URL: https://github.com/jundot/omlx
 
 LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 
-andrewyng / openworker
+unslothai / unsloth
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/andrewyng/openworker
+URL: https://github.com/unslothai/unsloth
+
+Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+
+magnitudedev / magnitude
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/magnitudedev/magnitude
+
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+jesdga95 / basalt
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/jesdga95/basalt
+
+Local inference engine optimized for NVIDIA Blackwell
+
+Infisical / infisical
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Infisical/infisical
+
+Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+thesysdev / openui
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/thesysdev/openui
+
+The Open Standard for Generative UI
 
 bitcoin / bitcoin
 Source: GitHub Trending
@@ -80,211 +103,211 @@ URL: https://github.com/Niko1221/Strata
 
 Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
-Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism
+RinDig / icm-architect
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/RinDig/icm-architect
+
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+
+Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
 Source: Hacker News
 Category: technology
-URL: https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism
-Published: 2026-12-05T21:46:45+00:00
-Score: 4
+URL: https://wasmdroid.dev/
+Published: 2026-12-07T09:06:27+00:00
+Score: 262
 
-Making It Easier to Build and Ship Games on Xbox
+NSF – Accelerated Bachelor's to PhD (AccelPhD)
 Source: Hacker News
 Category: technology
-URL: https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox
-Published: 2026-12-02T22:04:52+00:00
-Score: 4
+URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd
+Published: 2026-12-06T02:29:31+00:00
+Score: 44
 
-Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming
+So all software is free as in money now?
 Source: Hacker News
 Category: technology
-URL: https://www.youtube.com/watch?v=-1AajkwngqM
-Published: 2026-12-04T01:36:36+00:00
-Score: 160
+URL: https://matduggan.com/so-all-software-is-free-as-in-money-now
+Published: 2026-12-07T08:43:46+00:00
+Score: 350
 
-Variable-Length Integers in Go
+If you use Tokio, you should override the default allocator
 Source: Hacker News
 Category: technology
-URL: https://kmcd.dev/posts/variable-length-integers
-Published: 2026-12-02T07:25:04+00:00
-Score: 7
+URL: https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service
+Published: 2026-12-04T16:02:11+00:00
+Score: 102
 
-Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
+Xbox CLI
 Source: Hacker News
 Category: technology
-URL: https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens
-Published: 2026-12-02T13:18:58+00:00
-Score: 100
+URL: https://github.com/xbox/cli/blob/main/docs/README.md
+Published: 2026-12-03T12:13:29+00:00
+Score: 31
 
-Snakes can cartwheel, hilarious new slow-motion footage shows
+A Better UTF-8 Automaton
 Source: Hacker News
 Category: technology
-URL: https://www.sciencefocus.com/news/snakes-cartwheel-footage
-Published: 2026-12-01T22:32:34+00:00
-Score: 292
+URL: https://orlp.net/blog/utf8-dfa
+Published: 2026-12-06T12:55:15+00:00
+Score: 19
 
-How Hot Are Mitochondria?
-Source: Hacker News
-Category: technology
-URL: https://matthewleighton.substack.com/p/how-hot-are-mitochondria
-Published: 2026-12-01T15:58:51+00:00
-Score: 137
-
-Mistral Vibe: The coding agent for chonky codebases
+No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
 Source: Hacker News RSS
 Category: technology
-URL: https://mistral.ai/products/vibe
-Published: 2026-12-05T15:38:36+00:00
+URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps
+Published: 2026-12-07T10:46:20+00:00
 
-Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 454 # Comments: 154
+Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 407 # Comments: 140
 
-Joint statement from Anthropic and OpenAI on recent advances in cryptography
+Critical Vulnerability Chain in TeamViewer Clients
 Source: Hacker News RSS
 Category: technology
-URL: https://www.anthropic.com/news/joint-statement-cryptography
-Published: 2026-12-05T17:22:31+00:00
+URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017
+Published: 2026-12-07T11:35:17+00:00
 
-https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1183 # Comments: 785
+Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 462 # Comments: 124
 
-Yes, P-256 is probably cooked
+The smooth 4D Poincaré conjecture is false
 Source: Hacker News RSS
 Category: technology
-URL: https://www.int08h.com/post/how-cooked-are-your-keys
-Published: 2026-12-05T17:37:21+00:00
+URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false
+Published: 2026-12-07T11:53:21+00:00
 
-Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 373 # Comments: 203
+Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/ Comments URL: https://news.ycombinator.com/item?id=50794140 Points: 130 # Comments: 94
 
-DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166
+Tesla and SpaceX end talks over merger
 Source: Hacker News RSS
 Category: technology
-URL: https://dreamstation.systems/personal/dkimdebian.html
-Published: 2026-12-05T19:12:56+00:00
+URL: https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
+Published: 2026-12-07T12:12:10+00:00
 
-Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 228 # Comments: 37
+https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 229 # Comments: 351
 
-The need for at least a third mobile OS option
+P-256, Workhorse Elliptic Curve, Dies at 29
 Source: Hacker News RSS
 Category: technology
-URL: https://blog.ovalerio.net/archives/3359
-Published: 2026-12-05T19:30:07+00:00
+URL: https://www.int08h.com/post/p-256-obituary
+Published: 2026-12-07T13:02:00+00:00
 
-Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 362 # Comments: 301
+Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 27 # Comments: 3
 
-OpenBridge, a modern standard for industrial UIs
+The Flattening of Culture Enters the A.I. Era
 Source: Hacker News RSS
 Category: technology
-URL: https://www.openbridge.no/
-Published: 2026-12-05T21:31:51+00:00
+URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era
+Published: 2026-12-07T13:37:15+00:00
 
-Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 395 # Comments: 93
+Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 132 # Comments: 92
 
-I gave Claude a $100 drone and some instructions
+Ask HN: Were you notified by DoorDash about its 274M-account data breach?
 Source: Hacker News RSS
 Category: technology
-URL: https://oleksgorpynich.com/blog/claude-drone
-Published: 2026-12-05T23:13:03+00:00
+URL: https://news.ycombinator.com/item?id=50795410
+Published: 2026-12-07T14:06:55+00:00
 
-Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 272 # Comments: 106
+This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attention was this statement regarding DoorDash's disclosure: DoorDash advised that they had shut down the unauthorised access and had "directly notified affected users as required". I've searched my email history and found no such notification from DoorDash. Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself. Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the "as required" language. Comments URL: https://news.ycombinator.com/item?id=50795410 Points: 427 # Comments: 127
 
-The bitter lesson for agent memory
+Materia-UI: A Final Fantasy VII UI component library
 Source: Hacker News RSS
 Category: technology
-URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-Published: 2026-12-06T00:06:28+00:00
+URL: https://www.materia-ui.com/
+Published: 2026-12-07T14:32:15+00:00
 
-Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 427 # Comments: 140
+Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 613 # Comments: 124
 
-Linux 7.3 on a stock 4 MB Macintosh Plus
+Lawmakers Probe Data Security at ID Verification Firms
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/ActionRetro/nugget-linux
-Published: 2026-12-06T00:37:45+00:00
+URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms
+Published: 2026-12-07T15:19:41+00:00
 
-Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 173 # Comments: 45
+Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 108 # Comments: 47
 
-Open Music Theory
+NamiOS: Declarative, Opinionated and Polished Linux
 Source: Hacker News RSS
 Category: technology
-URL: https://viva.pressbooks.pub/openmusictheory
-Published: 2026-12-06T02:03:12+00:00
+URL: https://namios.dev/namios
+Published: 2026-12-07T15:20:13+00:00
 
-Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 214 # Comments: 69
+Article URL: https://namios.dev/namios Comments URL: https://news.ycombinator.com/item?id=50796264 Points: 56 # Comments: 43
 
-Gaia unveils two-billion-star map of our galaxy and beyond
+Bento: Take Software Apart
 Source: Hacker News RSS
 Category: technology
-URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
-Published: 2026-12-06T02:14:12+00:00
+URL: https://takeitapart.app/
+Published: 2026-12-07T15:30:00+00:00
 
-Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 259 # Comments: 98
+Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 114 # Comments: 55
 
-MAI Transcribe 2.5: The new frontier of speech recognition
+Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies
 Source: Hacker News RSS
 Category: technology
-URL: https://microsoft.ai/news/mai-transcribe-2-5
-Published: 2026-12-06T04:03:56+00:00
+URL: https://arxiv.org/abs/2612.07426
+Published: 2026-12-07T16:26:54+00:00
 
-Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 322 # Comments: 105
+Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 111 # Comments: 46
 
-OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+Little Snitch 7 is available
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
-Published: 2026-12-06T05:37:18+00:00
+URL: https://www.obdev.at/products/littlesnitch/index.html
+Published: 2026-12-07T16:35:15+00:00
 
-Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 307 # Comments: 85
+Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 155 # Comments: 91
 
-Minisign 2 Is Here
+Small acts of kindness matter more than you think (2023)
 Source: Hacker News RSS
 Category: technology
-URL: https://00f.net/2026/12/04/minisign2
-Published: 2026-12-06T06:49:14+00:00
+URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+Published: 2026-12-07T16:44:34+00:00
 
-Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 144 # Comments: 17
+Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 97 # Comments: 45
 
-Intel confirms Hyper-Threading flaw in several CPUs
+GitHub needs collective moderation primitives
 Source: Hacker News RSS
 Category: technology
-URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
-Published: 2026-12-06T07:53:47+00:00
+URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
+Published: 2026-12-07T16:54:26+00:00
 
-Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 205 # Comments: 102
+Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 118 # Comments: 45
 
-Local models are good enough now
+They are vibecoding in the field
 Source: Hacker News RSS
 Category: technology
-URL: https://www.potluria.com/blog/local-models-are-good-enough-now
-Published: 2026-12-06T12:32:50+00:00
+URL: https://fig.blue/posts/they-are-vibecoding-in-the-field
+Published: 2026-12-07T17:00:54+00:00
 
-Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 162 # Comments: 86
+Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 107 # Comments: 85
 
-An Antikythera Field Trip
+Converge (YC S23) is hiring a product engineer (NYC)
 Source: Hacker News RSS
 Category: technology
-URL: https://analogue.press/p/an-antikythera-field-trip
-Published: 2026-12-06T12:57:20+00:00
+URL: https://www.runconverge.com/careers/product-engineer
+Published: 2026-12-07T17:01:25+00:00
 
-Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 18 # Comments: 3
+Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0
 
-LLM UI Smells and How to Avoid Them
+Thank You HN: Six Years of Mathematics
 Source: Hacker News RSS
 Category: technology
-URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
-Published: 2026-12-06T13:36:11+00:00
+URL: https://news.ycombinator.com/item?id=50798828
+Published: 2026-12-07T18:46:09+00:00
 
-Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 134 # Comments: 73
+Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied: https://susam.net/msc-maths.html Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project! Comments URL: https://news.ycombinator.com/item?id=50798828 Points: 11 # Comments: 4
 
-Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project
+NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'
 Source: Hacker News RSS
 Category: technology
-URL: https://rootbar.app/
-Published: 2026-12-06T14:23:59+00:00
+URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology
+Published: 2026-12-07T18:47:02+00:00
 
-Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 5 # Comments: 1
+Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 71 # Comments: 38
 
-OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
+Security Incident Follow-Up
 Source: Hacker News RSS
 Category: technology
-URL: https://twitter.com/ns123abc/status/2128911006709457268
-Published: 2026-12-06T14:46:23+00:00
+URL: https://hex.pm/blog/security-incident-follow-up
+Published: 2026-12-07T18:57:37+00:00
 
-Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 11 # Comments: 3
+Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 8 # Comments: 1
