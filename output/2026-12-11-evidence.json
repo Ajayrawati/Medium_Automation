@@ -1,0 +1,81 @@
+{
+  "topic": "Item Comments Points",
+  "topic_key": "item-comments-points",
+  "confidence": 87.12,
+  "score_breakdown": {
+    "source_quality": 64.76,
+    "corroboration": 100.0,
+    "recency": 88.48,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.12,
+  "evidence": [
+    {
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "publisher": "duggan.ie",
+      "source": "Hacker News",
+      "reliability": 0.6,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-11T23:37:19.863165+00:00"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "publisher": "posthog.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-11T23:37:20.050378+00:00"
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "publisher": "moreisdifferent.blog",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-11T23:37:20.267780+00:00"
+    },
+    {
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "publisher": "portablemarkdown.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-11T23:37:20.359129+00:00"
+    },
+    {
+      "title": "A Kind Thing More People Should Do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "publisher": "unturnedhovel.bearblog.dev",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-11T23:37:20.500894+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "publisher": "artificialanalysis.ai",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-11T23:37:20.778151+00:00"
+    }
+  ]
+}
