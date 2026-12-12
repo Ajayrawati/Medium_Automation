@@ -1,0 +1,81 @@
+{
+  "topic": "Https Points Comments",
+  "topic_key": "https-points-comments",
+  "confidence": 88.18,
+  "score_breakdown": {
+    "source_quality": 64.75,
+    "corroboration": 100.0,
+    "recency": 93.76,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 98.18,
+  "evidence": [
+    {
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "publisher": "hzqtc.github.io",
+      "source": "Hacker News",
+      "reliability": 0.6,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-12T22:17:30.864055+00:00"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "publisher": "science.caseyhandmer.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-12T22:17:31.088294+00:00"
+    },
+    {
+      "title": "Ask HN: How unsafe are old devices?",
+      "url": "https://news.ycombinator.com/item?id=50869932",
+      "publisher": "news.ycombinator.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-12T22:17:31.310555+00:00"
+    },
+    {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "publisher": "github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-12T22:17:31.573489+00:00"
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "publisher": "www.tunbury.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-12T22:17:31.988586+00:00"
+    },
+    {
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "publisher": "100toolkit.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-12T22:17:32.180413+00:00"
+    }
+  ]
+}
