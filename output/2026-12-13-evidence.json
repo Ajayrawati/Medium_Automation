@@ -1,0 +1,81 @@
+{
+  "topic": "Points Comments Url",
+  "topic_key": "points-comments-url",
+  "confidence": 87.28,
+  "score_breakdown": {
+    "source_quality": 65.45,
+    "corroboration": 100.0,
+    "recency": 88.24,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.28,
+  "evidence": [
+    {
+      "title": "Proof of the Dao De Jing 42 Conjecture",
+      "url": "https://github.com/yuj1r0/dao42",
+      "publisher": "github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-13T21:45:01.502311+00:00"
+    },
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "publisher": "jobs.ashbyhq.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-13T21:45:01.566021+00:00"
+    },
+    {
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "publisher": "www.padoka.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-13T21:45:01.893210+00:00"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "publisher": "news.ycombinator.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-13T21:45:02.242926+00:00"
+    },
+    {
+      "title": "Global Azure Outage",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "publisher": "azure.status.microsoft",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-13T21:45:07.084072+00:00"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "publisher": "gravitylinux.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-13T21:45:07.208374+00:00"
+    }
+  ]
+}
