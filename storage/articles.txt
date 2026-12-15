@@ -1,30 +1,23 @@
-abhinavxd / libredesk
+Genymobile / scrcpy
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/abhinavxd/libredesk
+URL: https://github.com/Genymobile/scrcpy
 
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+Display and control your Android device
 
-antoniaci / blackbird
+openai / openai-cookbook
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/antoniaci/blackbird
+URL: https://github.com/openai/openai-cookbook
 
-An OSINT tool to search for accounts by username and email in social networks.
+Examples and guides for using the OpenAI API
 
-MervinPraison / PraisonAI
+qbittorrent / qBittorrent
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/MervinPraison/PraisonAI
+URL: https://github.com/qbittorrent/qBittorrent
 
-Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
-
-shiyu-coder / Kronos
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/shiyu-coder/Kronos
-
-Kronos: A Foundation Model for the Language of Financial Markets
+qBittorrent BitTorrent client
 
 NousResearch / hermes-agent
 Source: GitHub Trending
@@ -33,13 +26,6 @@ URL: https://github.com/NousResearch/hermes-agent
 
 The agent that grows with you
 
-AlexsJones / llmfit
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/AlexsJones/llmfit
-
-Hundreds of models & providers. One command to find what runs on your hardware.
-
 KeygraphHQ / shannon
 Source: GitHub Trending
 Category: technology
@@ -47,12 +33,12 @@ URL: https://github.com/KeygraphHQ/shannon
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
-koala73 / worldmonitor
+AlexsJones / llmfit
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/koala73/worldmonitor
+URL: https://github.com/AlexsJones/llmfit
 
-Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+Hundreds of models & providers. One command to find what runs on your hardware.
 
 twobirdsfly / Hentai-Park
 Source: GitHub Trending
@@ -61,19 +47,33 @@ URL: https://github.com/twobirdsfly/Hentai-Park
 
 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 
-cloudflare / security-audit-skill
+Alishahryar1 / free-claude-code
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/cloudflare/security-audit-skill
+URL: https://github.com/Alishahryar1/free-claude-code
 
-A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
-DietrichGebert / ponytail
+openai / skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/DietrichGebert/ponytail
+URL: https://github.com/openai/skills
 
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+Skills Catalog for Codex
+
+horizon-rust / horizon
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/horizon-rust/horizon
+
+Minecraft 26.3 rewritten in Rust.
+
+abhinavxd / libredesk
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/abhinavxd/libredesk
+
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
 
 mksglu / context-mode
 Source: GitHub Trending
@@ -82,197 +82,204 @@ URL: https://github.com/mksglu/context-mode
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
-TldrTLS: TLS in Plain English
+heygen-com / hyperframes
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/heygen-com/hyperframes
+
+Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+Service Degradation on Microsoft 365
 Source: Hacker News
 Category: technology
-URL: https://tldrtls.com/
-Published: 2026-12-08T16:54:49+00:00
-Score: 8
+URL: https://status.cloud.microsoft/
+Published: 2026-12-14T15:21:29+00:00
+Score: 257
 
-Ask HN: What are you optimistic about?
+Multiple Return Values, Without Boxing
 Source: Hacker News
 Category: technology
-URL: https://news.ycombinator.com/item?id=50872798
-Published: 2026-12-13T04:16:47+00:00
-Score: 563
+URL: https://jnkr.tech/blog/unboxed-multiple-returns
+Published: 2026-12-14T03:13:49+00:00
+Score: 16
 
-A guide through civil court for people who show up alone
+LLM Memory Calculator
 Source: Hacker News
 Category: technology
-URL: https://free.law/justice-initiatives/litigant-portal
-Published: 2026-12-13T04:08:35+00:00
-Score: 49
+URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator
+Published: 2026-12-14T16:01:18+00:00
+Score: 45
 
-The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
+HashiCorp HCP Terraform is still down after the weekend
 Source: Hacker News
 Category: technology
-URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
-Published: 2026-12-10T15:54:36+00:00
-Score: 139
+URL: https://status.hashicorp.com/
+Published: 2026-12-14T12:58:59+00:00
+Score: 559
 
-AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
+DeepSeek-v4.1-Flash-1214
 Source: Hacker News
 Category: technology
-URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models
-Published: 2026-12-12T21:18:38+00:00
-Score: 188
+URL: https://api-docs.deepseek.com/zh-cn/updates
+Published: 2026-12-14T12:40:17+00:00
+Score: 1882
 
-Disappearing White Christmas
+NIH director says "Havana syndrome" research was manipulated, unethical
 Source: Hacker News RSS
 Category: technology
-URL: https://www.adriankrebs.ch/blog/white-christmas
-Published: 2026-12-13T10:33:27+00:00
+URL: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical
+Published: 2026-12-14T16:41:25+00:00
 
-Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 344 # Comments: 184
+https://www.politico.com/news/2026/12/09/nih-bhattacharya-ha... https://www.thecipherbrief.com/inside-the-cia-havana-syndrom... https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-u... Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 113 # Comments: 100
 
-Engineered fabric cools skin by up to 12°C in extreme heat
+Gemini Agent
 Source: Hacker News RSS
 Category: technology
-URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
-Published: 2026-12-13T11:30:43+00:00
+URL: https://gemini.google/overview/agent
+Published: 2026-12-14T17:12:31+00:00
 
-Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 219 # Comments: 102
+Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 411 # Comments: 208
 
-Apple's password reset is offline with error 503
+Show HN: Grad – open-source post-training stack for developers
 Source: Hacker News RSS
 Category: technology
-URL: https://iforgot.apple.com/
-Published: 2026-12-13T12:37:27+00:00
+URL: https://github.com/gradiated/grad
+Published: 2026-12-14T17:25:06+00:00
 
-Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 349 # Comments: 197
+for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces. Comments URL: https://news.ycombinator.com/item?id=50893397 Points: 159 # Comments: 16
 
-Ask HN: Best Podcasts of 2026?
+US cybersecurity firm Kryptos Logic provided code which powered Predator spyware
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50876124
-Published: 2026-12-13T13:22:22+00:00
+URL: https://www.lighthousereports.com/investigation/hidden-exploits
+Published: 2026-12-14T17:30:31+00:00
 
-For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 110 # Comments: 171
+Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 210 # Comments: 23
 
-I turned my hometown into a 144 km² open world by talking to an old Echo Dot
+I cut GTA Online loading times by 70% (2021)
 Source: Hacker News RSS
 Category: technology
-URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot
-Published: 2026-12-13T14:14:38+00:00
+URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70
+Published: 2026-12-14T18:00:33+00:00
 
-Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 252 # Comments: 128
+Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 265 # Comments: 108
 
-Deterministic BitTorrent Infohashes for Open-Weight Models
+No home
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
-Published: 2026-12-13T14:26:20+00:00
+URL: https://ethanmarcotte.com/wrote/no-home
+Published: 2026-12-14T18:15:13+00:00
 
-Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 205 # Comments: 34
+Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 324 # Comments: 121
 
-First steps on a new server
+Wait till AI turns its attention to papers in the humanities and social sciences
 Source: Hacker News RSS
 Category: technology
-URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server
-Published: 2026-12-13T14:28:14+00:00
+URL: https://twitter.com/paulg/status/2132515722815316160
+Published: 2026-12-14T18:25:33+00:00
 
-Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 304 # Comments: 150
+Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 67 # Comments: 86
 
-Rust Needs to Decentralize
+Permission received from Arm to keep running this site
 Source: Hacker News RSS
 Category: technology
-URL: https://jyn.dev/rust-needs-to-decentralize
-Published: 2026-12-13T15:46:35+00:00
+URL: https://arm.jonpalmisc.com/?date=20261214
+Published: 2026-12-14T18:28:49+00:00
 
-Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 115 # Comments: 61
+Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 694 # Comments: 80
 
-A Language for Nobody
+Simulating iOS and Android
 Source: Hacker News RSS
 Category: technology
-URL: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody
-Published: 2026-12-13T16:38:05+00:00
+URL: https://peachsim.com/why
+Published: 2026-12-14T18:45:56+00:00
 
-Article URL: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/ Comments URL: https://news.ycombinator.com/item?id=50878383 Points: 40 # Comments: 14
+Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 150 # Comments: 24
 
-AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading
+Skydive
 Source: Hacker News RSS
 Category: technology
-URL: https://www.air.security/blog-posts/ai-hulud
-Published: 2026-12-13T18:47:49+00:00
+URL: https://openai.com/index/meet-skydive
+Published: 2026-12-14T19:02:44+00:00
 
-Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 80 # Comments: 40
+Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1055 # Comments: 975
 
-Consider the Lobster (2004) [pdf]
+I got hacked and now treat local security with more care
 Source: Hacker News RSS
 Category: technology
-URL: https://www.columbia.edu/~col8/lobsterarticle.pdf
-Published: 2026-12-13T18:50:14+00:00
+URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment
+Published: 2026-12-14T19:14:50+00:00
 
-Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 67 # Comments: 13
+Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 171 # Comments: 66
 
-Google Fi adds Verizon as a second 5G network
+Technical Review at Oxide
 Source: Hacker News RSS
 Category: technology
-URL: https://blog.google/products-and-platforms/products/google-fi-wireless/super-network
-Published: 2026-12-13T18:56:23+00:00
+URL: https://rfd.shared.oxide.computer/rfd/0801
+Published: 2026-12-14T19:25:33+00:00
 
-https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 99 # Comments: 62
+Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 181 # Comments: 55
 
-AI is writing the equivalent of the public internet every 15 days
+Ant Colony Simulation
 Source: Hacker News RSS
 Category: technology
-URL: https://www.sid.ai/research/llm-output-vs-human-text
-Published: 2026-12-13T19:06:06+00:00
+URL: https://antcolonysimulation.com/
+Published: 2026-12-14T20:04:48+00:00
 
-Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 206 # Comments: 169
+Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 115 # Comments: 29
 
-Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+MacBooks can feel what you type: read keystrokes from the built-in motion sensor
 Source: Hacker News RSS
 Category: technology
-URL: https://gravitylinux.org/blog/m4-release
-Published: 2026-12-13T19:39:58+00:00
+URL: https://github.com/ds-kimi/keytremor
+Published: 2026-12-14T20:43:21+00:00
 
-Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 150 # Comments: 50
+Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 180 # Comments: 60
 
-Global Azure Outage
+Unauthorized access to the information system of France's Ministry of Finance
 Source: Hacker News RSS
 Category: technology
-URL: https://azure.status.microsoft/en-us/status
-Published: 2026-12-13T19:57:19+00:00
+URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor
+Published: 2026-12-14T21:12:33+00:00
 
-Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 61 # Comments: 7
+Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 127 # Comments: 27
 
-Ask HN: What are you working on? (December 2026)
+360-JEPA: Latent Prediction Is All You Need (2026)
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50880426
-Published: 2026-12-13T19:58:37+00:00
+URL: https://deepcybo-physai.github.io/360-JEPA
+Published: 2026-12-14T22:02:43+00:00
 
-What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 64 # Comments: 215
+Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 32 # Comments: 3
 
-Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026
+Verification of the Alpöge–Anonymous–Claude Lean Proofs
 Source: Hacker News RSS
 Category: technology
-URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026
-Published: 2026-12-13T20:14:45+00:00
+URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html
+Published: 2026-12-15T00:05:28+00:00
 
-Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 11 # Comments: 2
+Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 37 # Comments: 32
 
-Bild AI (YC W25) Is a Founding Product Engineer
+GPT-6.3 Astra is a beast at video creation and 3D modeling
 Source: Hacker News RSS
 Category: technology
-URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036
-Published: 2026-12-13T21:00:31+00:00
+URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast
+Published: 2026-12-15T00:41:50+00:00
 
-Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0
+Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 71 # Comments: 23
 
-Native macOS on OnePlus Pad 2 Pro
+Vaught's Conjecture Is False
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
-Published: 2026-12-13T21:00:41+00:00
+URL: https://hexagonmath.org/2612.01919v1
+Published: 2026-12-15T00:42:17+00:00
 
-Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 24 # Comments: 3
+Article URL: https://hexagonmath.org/2612.01919v1 Comments URL: https://news.ycombinator.com/item?id=50899414 Points: 10 # Comments: 3
 
-Proof of the Dao De Jing 42 Conjecture
+Haiku Activity and Contract Report, November 2026
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/yuj1r0/dao42
-Published: 2026-12-13T21:06:28+00:00
+URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
+Published: 2026-12-15T01:41:33+00:00
 
-Article URL: https://github.com/yuj1r0/dao42 Comments URL: https://news.ycombinator.com/item?id=50881264 Points: 9 # Comments: 2
+Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 3 # Comments: 0
