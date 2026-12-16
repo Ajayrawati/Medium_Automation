@@ -1,79 +1,30 @@
-Genymobile / scrcpy
+openai / plugins
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Genymobile/scrcpy
+URL: https://github.com/openai/plugins
 
-Display and control your Android device
+OpenAI Plugins
 
-openai / openai-cookbook
+danieldaeschle / rusty-teams
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/openai/openai-cookbook
+URL: https://github.com/danieldaeschle/rusty-teams
 
-Examples and guides for using the OpenAI API
+A fast, native Microsoft Teams chat client.
 
-qbittorrent / qBittorrent
+mattpocock / skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/qbittorrent/qBittorrent
+URL: https://github.com/mattpocock/skills
 
-qBittorrent BitTorrent client
+Skills for Real Engineers. Straight from my .agents directory.
 
-NousResearch / hermes-agent
+shiyu-coder / Kronos
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/NousResearch/hermes-agent
+URL: https://github.com/shiyu-coder/Kronos
 
-The agent that grows with you
-
-KeygraphHQ / shannon
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/KeygraphHQ/shannon
-
-Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-AlexsJones / llmfit
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/AlexsJones/llmfit
-
-Hundreds of models & providers. One command to find what runs on your hardware.
-
-twobirdsfly / Hentai-Park
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/twobirdsfly/Hentai-Park
-
-跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-
-Alishahryar1 / free-claude-code
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/Alishahryar1/free-claude-code
-
-Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-
-openai / skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/openai/skills
-
-Skills Catalog for Codex
-
-horizon-rust / horizon
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/horizon-rust/horizon
-
-Minecraft 26.3 rewritten in Rust.
-
-abhinavxd / libredesk
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/abhinavxd/libredesk
-
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+Kronos: A Foundation Model for the Language of Financial Markets
 
 mksglu / context-mode
 Source: GitHub Trending
@@ -82,6 +33,34 @@ URL: https://github.com/mksglu/context-mode
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
+obra / superpowers
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/obra/superpowers
+
+An agentic skills framework & software development methodology that works.
+
+twobirdsfly / Hentai-Park
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/twobirdsfly/Hentai-Park
+
+跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+
+horizon-rust / horizon
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/horizon-rust/horizon
+
+Minecraft 26.3 rewritten in Rust.
+
+NousResearch / hermes-agent
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/NousResearch/hermes-agent
+
+The agent that grows with you
+
 heygen-com / hyperframes
 Source: GitHub Trending
 Category: technology
@@ -89,197 +68,204 @@ URL: https://github.com/heygen-com/hyperframes
 
 Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
-Service Degradation on Microsoft 365
+BitterSecurity / Decepticon
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/BitterSecurity/Decepticon
+
+Autonomous Hacking Agent for Red Team
+
+Trisecting an Angle with Origami
 Source: Hacker News
 Category: technology
-URL: https://status.cloud.microsoft/
-Published: 2026-12-14T15:21:29+00:00
-Score: 257
+URL: https://plus.maths.org/trisecting-angle-origami
+Published: 2026-12-14T11:43:46+00:00
+Score: 11
 
-Multiple Return Values, Without Boxing
+Understanding the limits of Python function inspection
 Source: Hacker News
 Category: technology
-URL: https://jnkr.tech/blog/unboxed-multiple-returns
-Published: 2026-12-14T03:13:49+00:00
-Score: 16
+URL: https://dhruvahuja.me/posts/python-function-inspection
+Published: 2026-12-14T13:32:02+00:00
+Score: 4
 
-LLM Memory Calculator
+Principles of Loop Engineering
 Source: Hacker News
 Category: technology
-URL: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator
-Published: 2026-12-14T16:01:18+00:00
-Score: 45
+URL: https://jonathannen.com/principles-of-loop-engineering
+Published: 2026-12-15T11:35:41+00:00
+Score: 534
 
-HashiCorp HCP Terraform is still down after the weekend
+Go Contributions in the LLM Era
 Source: Hacker News
 Category: technology
-URL: https://status.hashicorp.com/
-Published: 2026-12-14T12:58:59+00:00
-Score: 559
+URL: https://go.dev/blog/llm-era
+Published: 2026-12-15T14:53:47+00:00
+Score: 338
 
-DeepSeek-v4.1-Flash-1214
+Way faster lossless compression with LLMs
 Source: Hacker News
 Category: technology
-URL: https://api-docs.deepseek.com/zh-cn/updates
-Published: 2026-12-14T12:40:17+00:00
-Score: 1882
+URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms
+Published: 2026-12-16T01:42:12+00:00
+Score: 8
 
-NIH director says "Havana syndrome" research was manipulated, unethical
+Show HN: Dedalus Machines – Putting the E back in EC2
 Source: Hacker News RSS
 Category: technology
-URL: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical
-Published: 2026-12-14T16:41:25+00:00
+URL: https://news.ycombinator.com/item?id=50905886
+Published: 2026-12-15T15:10:39+00:00
 
-https://www.politico.com/news/2026/12/09/nih-bhattacharya-ha... https://www.thecipherbrief.com/inside-the-cia-havana-syndrom... https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-u... Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 113 # Comments: 100
+When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There's gotta be an easier way... So I went back to EC2. A real computer, finally. But it's a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum. Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn't. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go. And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what's actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can't be Multi-AZ, which launched the same day. WTF!? So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it's not usable until TWO FUCKING MINUTES after I make the API call. Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry. What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is. When I'm not using it, it should cost nothing. When I'm using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that's still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification. We're in the cloud for cryin' out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic. Surprisingly, this primitive I wanted didn't exist. So I built it. I'm calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it's a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM. Here's how it works... I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking. Sun Micro used to say "The network is the computer" (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern). To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right. When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn't welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that's yet again another story for another day. Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage. Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and /dev/kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM. I got 99 problems, but the E ain't one. Now my only problem is agents sliding into my DMs. Take one for a spin at https://dedaluslabs.ai . Docs at https://docs.dedaluslabs.ai . Let me know what you think! Comments URL: https://news.ycombinator.com/item?id=50905886 Points: 91 # Comments: 50
 
-Gemini Agent
+ZRuby: A Ruby Implementation in Zig
 Source: Hacker News RSS
 Category: technology
-URL: https://gemini.google/overview/agent
-Published: 2026-12-14T17:12:31+00:00
+URL: https://github.com/tenderlove/zruby
+Published: 2026-12-15T15:31:05+00:00
 
-Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 411 # Comments: 208
+Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 205 # Comments: 38
 
-Show HN: Grad – open-source post-training stack for developers
+Researcher releases iOS zero-day after no response from Apple
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/gradiated/grad
-Published: 2026-12-14T17:25:06+00:00
+URL: https://github.com/lostfnm/hotd0g
+Published: 2026-12-15T16:03:32+00:00
 
-for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models. we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context. at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence. this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces. Comments URL: https://news.ycombinator.com/item?id=50893397 Points: 159 # Comments: 16
+Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1803 # Comments: 921
 
-US cybersecurity firm Kryptos Logic provided code which powered Predator spyware
+The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
 Source: Hacker News RSS
 Category: technology
-URL: https://www.lighthousereports.com/investigation/hidden-exploits
-Published: 2026-12-14T17:30:31+00:00
+URL: https://jo3-l.dev/posts/chonky-sdk
+Published: 2026-12-15T16:19:24+00:00
 
-Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 210 # Comments: 23
+Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 169 # Comments: 103
 
-I cut GTA Online loading times by 70% (2021)
+Sprites 2
 Source: Hacker News RSS
 Category: technology
-URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70
-Published: 2026-12-14T18:00:33+00:00
+URL: https://docs.fly.io/sprites/sprites-2/overview
+Published: 2026-12-15T16:32:53+00:00
 
-Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 265 # Comments: 108
+Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 109 # Comments: 75
 
-No home
+Fibmalloc, the new fastest general-purpose memory allocator
 Source: Hacker News RSS
 Category: technology
-URL: https://ethanmarcotte.com/wrote/no-home
-Published: 2026-12-14T18:15:13+00:00
+URL: https://github.com/rfgplk/fibmalloc
+Published: 2026-12-15T17:26:23+00:00
 
-Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 324 # Comments: 121
+Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 145 # Comments: 43
 
-Wait till AI turns its attention to papers in the humanities and social sciences
+Ask HN: Are you using your co-workers vibecoded tools?
 Source: Hacker News RSS
 Category: technology
-URL: https://twitter.com/paulg/status/2132515722815316160
-Published: 2026-12-14T18:25:33+00:00
+URL: https://news.ycombinator.com/item?id=50908326
+Published: 2026-12-15T18:02:09+00:00
 
-Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 67 # Comments: 86
+I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like "here's where you can download it" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones. Comments URL: https://news.ycombinator.com/item?id=50908326 Points: 232 # Comments: 218
 
-Permission received from Arm to keep running this site
+Lyria 4: Evolving music generation into co-production
 Source: Hacker News RSS
 Category: technology
-URL: https://arm.jonpalmisc.com/?date=20261214
-Published: 2026-12-14T18:28:49+00:00
+URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4
+Published: 2026-12-15T18:36:08+00:00
 
-Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 694 # Comments: 80
+Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ Comments URL: https://news.ycombinator.com/item?id=50908817 Points: 74 # Comments: 69
 
-Simulating iOS and Android
+OpenPilot 1.0
 Source: Hacker News RSS
 Category: technology
-URL: https://peachsim.com/why
-Published: 2026-12-14T18:45:56+00:00
+URL: https://blog.comma.ai/openpilot1.0
+Published: 2026-12-15T19:14:36+00:00
 
-Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 150 # Comments: 24
+Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 603 # Comments: 231
 
-Skydive
+Pwned Rewind
 Source: Hacker News RSS
 Category: technology
-URL: https://openai.com/index/meet-skydive
-Published: 2026-12-14T19:02:44+00:00
+URL: https://rewind.haveibeenpwned.com/
+Published: 2026-12-15T19:52:27+00:00
 
-Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1055 # Comments: 975
+Article URL: https://rewind.haveibeenpwned.com/ Comments URL: https://news.ycombinator.com/item?id=50909809 Points: 66 # Comments: 22
 
-I got hacked and now treat local security with more care
+Cornell-born detector that sees atoms now on the market
 Source: Hacker News RSS
 Category: technology
-URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment
-Published: 2026-12-14T19:14:50+00:00
+URL: https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market
+Published: 2026-12-15T20:34:56+00:00
 
-Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 171 # Comments: 66
+Article URL: https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market Comments URL: https://news.ycombinator.com/item?id=50910359 Points: 44 # Comments: 10
 
-Technical Review at Oxide
+Privacy and Security Notice: Health100 Personal Health Records Privacy Policy
 Source: Hacker News RSS
 Category: technology
-URL: https://rfd.shared.oxide.computer/rfd/0801
-Published: 2026-12-14T19:25:33+00:00
+URL: https://www.health100.com/phr_privacy_policy
+Published: 2026-12-15T20:48:44+00:00
 
-Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 181 # Comments: 55
+Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 334 # Comments: 99
 
-Ant Colony Simulation
+Ask HN: Is Hacker News getting slower?
 Source: Hacker News RSS
 Category: technology
-URL: https://antcolonysimulation.com/
-Published: 2026-12-14T20:04:48+00:00
+URL: https://news.ycombinator.com/item?id=50910683
+Published: 2026-12-15T21:02:43+00:00
 
-Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 115 # Comments: 29
+Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying "That's why we can't have nice things" to apply to Hacker News. Have you noticed any slowdown or is it just me? Comments URL: https://news.ycombinator.com/item?id=50910683 Points: 184 # Comments: 105
 
-MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+Statement on Blacklight Findings
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/ds-kimi/keytremor
-Published: 2026-12-14T20:43:21+00:00
+URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings
+Published: 2026-12-15T21:21:36+00:00
 
-Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 180 # Comments: 60
+Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/ Comments URL: https://news.ycombinator.com/item?id=50910904 Points: 68 # Comments: 16
 
-Unauthorized access to the information system of France's Ministry of Finance
+AI was cheap until we couldn't work without it
 Source: Hacker News RSS
 Category: technology
-URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor
-Published: 2026-12-14T21:12:33+00:00
+URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it
+Published: 2026-12-15T21:57:34+00:00
 
-Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 127 # Comments: 27
+Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 77 # Comments: 126
 
-360-JEPA: Latent Prediction Is All You Need (2026)
+Gemini Decision 2
 Source: Hacker News RSS
 Category: technology
-URL: https://deepcybo-physai.github.io/360-JEPA
-Published: 2026-12-14T22:02:43+00:00
+URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2
+Published: 2026-12-15T22:07:20+00:00
 
-Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 32 # Comments: 3
+https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 198 # Comments: 65
 
-Verification of the Alpöge–Anonymous–Claude Lean Proofs
+Hospital closures cut patient mortality by shifting patients to better hospitals
 Source: Hacker News RSS
 Category: technology
-URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html
-Published: 2026-12-15T00:05:28+00:00
+URL: https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366
+Published: 2026-12-16T00:03:43+00:00
 
-Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 37 # Comments: 32
+Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 38 # Comments: 33
 
-GPT-6.3 Astra is a beast at video creation and 3D modeling
+Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
 Source: Hacker News RSS
 Category: technology
-URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast
-Published: 2026-12-15T00:41:50+00:00
+URL: https://www.youtube.com/watch?v=1Lka-hNXP74
+Published: 2026-12-16T00:26:59+00:00
 
-Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 71 # Comments: 23
+Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 152 # Comments: 32
 
-Vaught's Conjecture Is False
+An Open Letter and Public Petition to the United States Congress
 Source: Hacker News RSS
 Category: technology
-URL: https://hexagonmath.org/2612.01919v1
-Published: 2026-12-15T00:42:17+00:00
+URL: https://openintelligence.foundation/protect-open-models
+Published: 2026-12-16T00:36:57+00:00
 
-Article URL: https://hexagonmath.org/2612.01919v1 Comments URL: https://news.ycombinator.com/item?id=50899414 Points: 10 # Comments: 3
+Article URL: https://openintelligence.foundation/protect-open-models/ Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 252 # Comments: 96
 
-Haiku Activity and Contract Report, November 2026
+Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
 Source: Hacker News RSS
 Category: technology
-URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
-Published: 2026-12-15T01:41:33+00:00
+URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out
+Published: 2026-12-16T01:02:34+00:00
 
-Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 3 # Comments: 0
+Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 24 # Comments: 13
