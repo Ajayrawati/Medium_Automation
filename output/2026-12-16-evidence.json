@@ -1,81 +1,81 @@
 {
-  "topic": "Points Url Comments",
-  "topic_key": "points-url-comments",
-  "confidence": 87.8,
+  "topic": "Https Url News.ycombinator.com",
+  "topic_key": "https-url-news.ycombinator.com",
+  "confidence": 87.52,
   "score_breakdown": {
     "source_quality": 65.0,
     "corroboration": 100.0,
-    "recency": 91.49,
+    "recency": 90.11,
     "relevance": 100.0,
     "momentum": 100.0
   },
-  "final_vote": 97.8,
+  "final_vote": 97.52,
   "evidence": [
     {
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "publisher": "www.simonsfoundation.org",
-      "source": "Hacker News RSS",
-      "reliability": 0.65,
-      "corroborated": true,
-      "retrieval_status": "rechecked",
-      "has_code_snippet": false,
-      "collected_at": "2026-12-16T02:23:57.297000+00:00"
-    },
-    {
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "publisher": "openintelligence.foundation",
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "publisher": "www.workatastartup.com",
       "source": "Hacker News RSS",
       "reliability": 0.65,
       "corroborated": true,
       "retrieval_status": "source-summary",
       "has_code_snippet": false,
-      "collected_at": "2026-12-16T02:23:57.854030+00:00"
+      "collected_at": "2026-12-16T17:18:07.823713+00:00"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "publisher": "www.youtube.com",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "publisher": "www.techspot.com",
       "source": "Hacker News RSS",
       "reliability": 0.65,
       "corroborated": true,
       "retrieval_status": "rechecked",
       "has_code_snippet": false,
-      "collected_at": "2026-12-16T02:23:58.631666+00:00"
+      "collected_at": "2026-12-16T17:18:08.041532+00:00"
     },
     {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "publisher": "www.aeaweb.org",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "publisher": "www.allstate.com",
       "source": "Hacker News RSS",
       "reliability": 0.65,
       "corroborated": true,
       "retrieval_status": "rechecked",
       "has_code_snippet": false,
-      "collected_at": "2026-12-16T02:23:59.140492+00:00"
+      "collected_at": "2026-12-16T17:18:11.489644+00:00"
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "publisher": "blog.google",
       "source": "Hacker News RSS",
       "reliability": 0.65,
       "corroborated": true,
       "retrieval_status": "rechecked",
-      "has_code_snippet": true,
-      "collected_at": "2026-12-16T02:23:59.425483+00:00"
+      "has_code_snippet": false,
+      "collected_at": "2026-12-16T17:18:11.738320+00:00"
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "publisher": "www.thepricer.org",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "publisher": "www.reuters.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-16T17:18:11.864775+00:00"
+    },
+    {
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "publisher": "github.com",
       "source": "Hacker News RSS",
       "reliability": 0.65,
       "corroborated": true,
       "retrieval_status": "rechecked",
       "has_code_snippet": false,
-      "collected_at": "2026-12-16T02:23:59.622782+00:00"
+      "collected_at": "2026-12-16T17:18:12.176740+00:00"
     }
   ]
 }
