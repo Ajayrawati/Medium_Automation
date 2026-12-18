@@ -1,23 +1,16 @@
-obra / superpowers
+NVIDIA / physicsnemo
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/obra/superpowers
+URL: https://github.com/NVIDIA/physicsnemo
 
-An agentic skills framework & software development methodology that works.
+PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
 
-BitterSecurity / Decepticon
+vllm-project / vllm-ascend
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/BitterSecurity/Decepticon
+URL: https://github.com/vllm-project/vllm-ascend
 
-Autonomous Hacking Agent for Red Team
-
-Zaneris / passenger
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/Zaneris/passenger
-
-An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+Community maintained hardware plugin for vLLM on Huawei Ascend
 
 aquasecurity / trivy
 Source: GitHub Trending
@@ -26,33 +19,26 @@ URL: https://github.com/aquasecurity/trivy
 
 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
-commaai / openpilot
+fastrepl / anarlog
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/commaai/openpilot
+URL: https://github.com/fastrepl/anarlog
 
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
-gofiber / fiber
+unitycatalog / unitycatalog
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/gofiber/fiber
+URL: https://github.com/unitycatalog/unitycatalog
 
-⚡️ Express inspired web framework written in Go
+Open, Multi-modal Catalog for Data & AI
 
-danieldaeschle / rusty-teams
+obra / superpowers
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/danieldaeschle/rusty-teams
+URL: https://github.com/obra/superpowers
 
-A fast, native Microsoft Teams chat client.
-
-google-gemini / gemini-skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/google-gemini/gemini-skills
-
-Skills for the Gemini API, SDK and model/agent interactions
+An agentic skills framework & software development methodology that works.
 
 shanraisshan / claude-code-best-practice
 Source: GitHub Trending
@@ -61,12 +47,26 @@ URL: https://github.com/shanraisshan/claude-code-best-practice
 
 from vibe coding to agentic engineering - practice makes claude perfect
 
-mattpocock / skills
+commaai / openpilot
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/mattpocock/skills
+URL: https://github.com/commaai/openpilot
 
-Skills for Real Engineers. Straight from my .agents directory.
+openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+
+google-gemini / gemini-skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/google-gemini/gemini-skills
+
+Skills for the Gemini API, SDK and model/agent interactions
+
+php / php-src
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/php/php-src
+
+The PHP Interpreter
 
 openai / plugins
 Source: GitHub Trending
@@ -75,204 +75,204 @@ URL: https://github.com/openai/plugins
 
 OpenAI Plugins
 
-Opensky – Open-source alternative to OpenAI Skydive
+Leonxlnx / cinetic
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Leonxlnx/cinetic
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+mattpocock / skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/mattpocock/skills
+
+Skills for Real Engineers. Straight from my .agents directory.
+
+Unshredding the Epstein Files
 Source: Hacker News
 Category: technology
-URL: https://github.com/saadkamal/opensky
-Published: 2026-12-16T15:19:06+00:00
-Score: 543
+URL: https://thijs.net/posts/epstein-files-unshredded
+Published: 2026-12-17T04:44:07+00:00
+Score: 748
 
-Micron and Apple expand partnership with American-made memory
+Gmail "Send as" for third-party accounts is staying
 Source: Hacker News
 Category: technology
-URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory
-Published: 2026-12-16T14:29:14+00:00
-Score: 491
+URL: https://support.google.com/mail/answer/17101213?hl=en
+Published: 2026-12-17T06:42:36+00:00
+Score: 357
 
-Bach and the Musical Möbius Strip
+Bill C-22's passage is a generational mistake
 Source: Hacker News
 Category: technology
-URL: https://plus.maths.org/topology-music-m-bius-strip
-Published: 2026-12-15T07:01:50+00:00
-Score: 40
+URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+Published: 2026-12-17T14:24:52+00:00
+Score: 1541
 
-FreeBSD 15.2
+Show HN: Everything Is Shit Now
 Source: Hacker News
 Category: technology
-URL: https://www.freebsd.org/releases/15.2R/relnotes
-Published: 2026-12-15T04:20:48+00:00
-Score: 153
+URL: https://enshittification.peng.ly/
+Published: 2026-12-18T12:24:05+00:00
+Score: 36
 
-Typography of Neon Genesis Evangelion (2019)
-Source: Hacker News
-Category: technology
-URL: https://fontsinuse.com/uses/28760/neon-genesis-evangelion
-Published: 2026-12-12T15:31:38+00:00
-Score: 121
-
-2027 is prime year
-Source: Hacker News
-Category: technology
-URL: https://community.wolfram.com/t/2027-is-prime-year/28811
-Published: 2026-12-13T15:43:51+00:00
-Score: 178
-
-What's using all my System Data on iOS?
+Goodbye Electron: Native desktop and web on Rune
 Source: Hacker News RSS
 Category: technology
-URL: https://sebastian.io/blog/tracking-ios-storage-system-data
-Published: 2026-12-16T16:00:10+00:00
+URL: https://opencode.ai/changelog/v2.6.0
+Published: 2026-12-17T15:01:06+00:00
 
-Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 249 # Comments: 75
+Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 959 # Comments: 556
 
-Allstate has been attacked almost continuously by AI tools
+Claude Conjectures
 Source: Hacker News RSS
 Category: technology
-URL: https://www.allstate.com/serviceupdate
-Published: 2026-12-16T16:22:03+00:00
+URL: https://www.anthropic.com/conjectures
+Published: 2026-12-17T17:05:34+00:00
 
-Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 516 # Comments: 385
+Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 614 # Comments: 366
 
-AI undermines decades of research on effective problem solving
+1Password autofill leaked name, email and partial card numbers
 Source: Hacker News RSS
 Category: technology
-URL: https://www.fast.ai/posts/2026-12-09-problem-finding
-Published: 2026-12-16T16:23:17+00:00
+URL: https://www.terra.security/blog/1leak-1password-autofill-leak
+Published: 2026-12-17T17:43:42+00:00
 
-Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 537 # Comments: 224
+Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 496 # Comments: 244
 
-Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
+Mistral 5 Nano and Flash
 Source: Hacker News RSS
 Category: technology
-URL: https://redis.io/blog/security-incident-redis-development-systems-122026
-Published: 2026-12-16T18:45:47+00:00
+URL: https://mistral.ai/news/mistral-5
+Published: 2026-12-17T18:33:57+00:00
 
-Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 387 # Comments: 97
+Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1448 # Comments: 354
 
-The end of Anna's Archive
+Magnolia, a free post-quantum CA operated in Europe
 Source: Hacker News RSS
 Category: technology
-URL: https://annas-archive.gl/
-Published: 2026-12-16T18:58:40+00:00
+URL: https://blog.magnolia-ca.eu/hello
+Published: 2026-12-17T20:30:57+00:00
 
-Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3442 # Comments: 845
+Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 400 # Comments: 50
 
-Tapping Don't Allow did not stop an app from accessing camera in iOS
+Keycloak authentication bypass/account takeover vulnerability
 Source: Hacker News RSS
 Category: technology
-URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass
-Published: 2026-12-16T19:19:40+00:00
+URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227
+Published: 2026-12-17T20:44:55+00:00
 
-Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 505 # Comments: 136
+https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 397 # Comments: 125
 
-Upcoming Critical PHP Security Release
+Pangram Bounty Claimed
 Source: Hacker News RSS
 Category: technology
-URL: https://www.php.net/archive/2026.php
-Published: 2026-12-16T19:56:01+00:00
+URL: https://www.pangram.com/blog/false-positive-bounty-update-2026
+Published: 2026-12-17T22:46:08+00:00
 
-Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 318 # Comments: 193
+Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 245 # Comments: 188
 
-Own Your Phone
+Π1: Expanding the Horizon of Physical Autonomy
 Source: Hacker News RSS
 Category: technology
-URL: https://www.ownyourphone.org/
-Published: 2026-12-16T19:58:25+00:00
+URL: https://www.pi.website/blog/pi1
+Published: 2026-12-18T00:32:18+00:00
 
-Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1388 # Comments: 382
+Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 127 # Comments: 48
 
-Gemini Live 1 and Gemini Live Duplex 1
+Mathocalypse Tracker
 Source: Hacker News RSS
 Category: technology
-URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1
-Published: 2026-12-16T20:07:25+00:00
+URL: https://defensesindepth.bio/mathocalypse-tracker
+Published: 2026-12-18T00:33:39+00:00
 
-Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 331 # Comments: 121
+Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 172 # Comments: 134
 
-Muse Ember 1.1
+GCC, Clang and Rust string sorting is quadratically slow
 Source: Hacker News RSS
 Category: technology
-URL: https://dev.meta.ai/models/muse-ember
-Published: 2026-12-16T20:31:53+00:00
+URL: https://github.com/tczajka/slow-sort
+Published: 2026-12-18T02:14:33+00:00
 
-Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 202 # Comments: 83
+Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 83 # Comments: 38
 
-Windscribe Is Leaving Canada
+Formally Verifying Signal's Security at the Machine-Code Level
 Source: Hacker News RSS
 Category: technology
-URL: https://windscribe.com/blog/windscribe-is-leaving-canada
-Published: 2026-12-16T22:05:48+00:00
+URL: https://arxiv.org/abs/2612.26424
+Published: 2026-12-18T02:53:49+00:00
 
-Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 549 # Comments: 117
+Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 128 # Comments: 27
 
-Show HN: I'm 80 and built a wisdom playground with AI
+My first hardware project in Shenzhen
 Source: Hacker News RSS
 Category: technology
-URL: https://wisdomtable.ai/
-Published: 2026-12-16T23:02:25+00:00
+URL: https://livingmechanisms.com/blog/piaf-in-shenzhen
+Published: 2026-12-18T03:26:32+00:00
 
-Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice "tell me more," or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words. Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift. The few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short. Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 349 # Comments: 93
+Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 122 # Comments: 56
 
-Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50927980
-Published: 2026-12-16T23:44:46+00:00
+URL: https://www.gr.inc/releases/relic
+Published: 2026-12-18T04:32:10+00:00
 
-According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret. This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada. The bill was opposed by all opposing parties in Canada’s legislature. https://ccla.org/take-action/civil-liberties-alerts/bill-c-2... https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50927980 Points: 1859 # Comments: 725
+Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 73 # Comments: 30
 
-Linux privilege escalation on every kernel from v4.20
+The Hacker News community in your city
 Source: Hacker News RSS
 Category: technology
-URL: https://seclists.org/oss-sec/2026/q4/1214
-Published: 2026-12-17T00:04:32+00:00
+URL: https://meet.hn/
+Published: 2026-12-18T04:55:30+00:00
 
-https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 495 # Comments: 195
+Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 511 # Comments: 178
 
-PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+Open-source ~30 MB Go alternative to OpenAI Skydive
 Source: Hacker News RSS
 Category: technology
-URL: https://www.pgbouncer.org/changelog.html
-Published: 2026-12-17T01:12:08+00:00
+URL: https://github.com/web-casa/divemakeup
+Published: 2026-12-18T05:30:04+00:00
 
-Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 226 # Comments: 60
+Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 155 # Comments: 74
 
-A woman buried in France 23k years ago carried Siberian DNA
+NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
 Source: Hacker News RSS
 Category: technology
-URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635
-Published: 2026-12-17T01:49:38+00:00
+URL: https://github.com/jonathanmuller/NoModem
+Published: 2026-12-18T05:40:48+00:00
 
-Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 101 # Comments: 36
+Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 334 # Comments: 88
 
-Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+Lies, Damned Lies, and AI Benchmarks
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50933107
-Published: 2026-12-17T09:18:12+00:00
+URL: https://hamel.dev/blog/posts/benchmarks
+Published: 2026-12-18T08:44:07+00:00
 
-My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available." it flagged due to "Frontier AI" and sent me to opus5 Comments URL: https://news.ycombinator.com/item?id=50933107 Points: 263 # Comments: 105
+Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 143 # Comments: 47
 
-Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?
+Show HN: Fredrin.com – The Multiplayer Software Factory
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50933620
-Published: 2026-12-17T10:19:50+00:00
+URL: https://www.fredrin.com/
+Published: 2026-12-18T08:48:20+00:00
 
-It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual "see you in the new year" might be optimistic this time Comments URL: https://news.ycombinator.com/item?id=50933620 Points: 98 # Comments: 122
+Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 27 # Comments: 18
 
-TikTok Fined a Record $2B in Europe over 'Addictive Design'
+IP address retention by ISPs approved in Germany
 Source: Hacker News RSS
 Category: technology
-URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
-Published: 2026-12-17T11:25:20+00:00
+URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
+Published: 2026-12-18T11:30:32+00:00
 
-Article URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html Comments URL: https://news.ycombinator.com/item?id=50934184 Points: 23 # Comments: 13
+Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 119 # Comments: 71
 
-Do you notice any change in the quality of software around you?
+Glasskube (YC S24) Is Hiring a Founding GTM in Chicago
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50934336
-Published: 2026-12-17T11:44:23+00:00
+URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm
+Published: 2026-12-18T12:01:11+00:00
 
-With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial improvement in 2026? Like your banking, insurance company, government portals, software inside your car, enterprise software, etc. becomes substantially better and “pain free” to use? Comments URL: https://news.ycombinator.com/item?id=50934336 Points: 19 # Comments: 38
+Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0
