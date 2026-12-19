@@ -1,58 +1,9 @@
-NVIDIA / physicsnemo
+HKUDS / Vibe-Trading
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/NVIDIA/physicsnemo
+URL: https://github.com/HKUDS/Vibe-Trading
 
-PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-
-vllm-project / vllm-ascend
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/vllm-project/vllm-ascend
-
-Community maintained hardware plugin for vLLM on Huawei Ascend
-
-aquasecurity / trivy
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/aquasecurity/trivy
-
-Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-
-fastrepl / anarlog
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/fastrepl/anarlog
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-unitycatalog / unitycatalog
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/unitycatalog/unitycatalog
-
-Open, Multi-modal Catalog for Data & AI
-
-obra / superpowers
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/obra/superpowers
-
-An agentic skills framework & software development methodology that works.
-
-shanraisshan / claude-code-best-practice
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/shanraisshan/claude-code-best-practice
-
-from vibe coding to agentic engineering - practice makes claude perfect
-
-commaai / openpilot
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/commaai/openpilot
-
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+"Vibe-Trading: Your Personal Trading Agent"
 
 google-gemini / gemini-skills
 Source: GitHub Trending
@@ -61,26 +12,54 @@ URL: https://github.com/google-gemini/gemini-skills
 
 Skills for the Gemini API, SDK and model/agent interactions
 
-php / php-src
+immich-app / immich
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/php/php-src
+URL: https://github.com/immich-app/immich
 
-The PHP Interpreter
+High performance self-hosted photo and video management solution.
 
-openai / plugins
+seemoo-lab / openhaystack
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/openai/plugins
+URL: https://github.com/seemoo-lab/openhaystack
 
-OpenAI Plugins
+Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 
-Leonxlnx / cinetic
+0x4m4 / hexstrike-ai
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Leonxlnx/cinetic
+URL: https://github.com/0x4m4/hexstrike-ai
 
-Cinematic launch films and motion design from code, directed by your coding agent.
+HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+
+antirez / ds4
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/antirez/ds4
+
+DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+
+NVIDIA / physicsnemo
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/NVIDIA/physicsnemo
+
+PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+
+fastrepl / anarlog
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/fastrepl/anarlog
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+commaai / openpilot
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/commaai/openpilot
+
+openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
 
 mattpocock / skills
 Source: GitHub Trending
@@ -89,190 +68,225 @@ URL: https://github.com/mattpocock/skills
 
 Skills for Real Engineers. Straight from my .agents directory.
 
-Unshredding the Epstein Files
+HiveForensics-AI / knolo-core
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/HiveForensics-AI/knolo-core
+
+The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+
+sickn33 / agentic-awesome-skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/sickn33/agentic-awesome-skills
+
+3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+Leonxlnx / cinetic
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Leonxlnx/cinetic
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+google / GNM
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/google/GNM
+
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+Making Firecracker Deterministic
 Source: Hacker News
 Category: technology
-URL: https://thijs.net/posts/epstein-files-unshredded
-Published: 2026-12-17T04:44:07+00:00
-Score: 748
+URL: https://trigger.dev/blog/deterministic-firecracker-vms
+Published: 2026-12-16T19:22:23+00:00
+Score: 57
 
-Gmail "Send as" for third-party accounts is staying
+The Interactive Guide to Unicycling
 Source: Hacker News
 Category: technology
-URL: https://support.google.com/mail/answer/17101213?hl=en
-Published: 2026-12-17T06:42:36+00:00
-Score: 357
+URL: https://vale.rocks/posts/unicycle-guide
+Published: 2026-12-17T06:03:55+00:00
+Score: 6
 
-Bill C-22's passage is a generational mistake
+The Missing IBM Slides
 Source: Hacker News
 Category: technology
-URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
-Published: 2026-12-17T14:24:52+00:00
-Score: 1541
+URL: https://mylesmarino.com/posts/ibm
+Published: 2026-12-16T14:06:04+00:00
+Score: 75
 
-Show HN: Everything Is Shit Now
+PureDarwin 2026.12: A Fresh Start
 Source: Hacker News
 Category: technology
-URL: https://enshittification.peng.ly/
-Published: 2026-12-18T12:24:05+00:00
-Score: 36
+URL: https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html
+Published: 2026-12-16T05:21:34+00:00
+Score: 41
 
-Goodbye Electron: Native desktop and web on Rune
+What Happened to 3dfx
+Source: Hacker News
+Category: technology
+URL: https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000
+Published: 2026-12-16T14:28:00+00:00
+Score: 43
+
+GPT‑Live‑1.2 with full-duplex video
 Source: Hacker News RSS
 Category: technology
-URL: https://opencode.ai/changelog/v2.6.0
-Published: 2026-12-17T15:01:06+00:00
+URL: https://openai.com/index/introducing-gpt-live-1-2
+Published: 2026-12-18T16:04:39+00:00
 
-Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 959 # Comments: 556
+Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 445 # Comments: 201
 
-Claude Conjectures
+Anthropic's Rattle Language
 Source: Hacker News RSS
 Category: technology
-URL: https://www.anthropic.com/conjectures
-Published: 2026-12-17T17:05:34+00:00
+URL: https://github.com/anthropics/rattle
+Published: 2026-12-18T16:15:01+00:00
 
-Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 614 # Comments: 366
+Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 690 # Comments: 401
 
-1Password autofill leaked name, email and partial card numbers
+Gemini Helium
 Source: Hacker News RSS
 Category: technology
-URL: https://www.terra.security/blog/1leak-1password-autofill-leak
-Published: 2026-12-17T17:43:42+00:00
+URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
+Published: 2026-12-18T16:33:12+00:00
 
-Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 496 # Comments: 244
+Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 725 # Comments: 592
 
-Mistral 5 Nano and Flash
+Swarmholler: Search Anna's Archive and other book and paper catalogs offline
 Source: Hacker News RSS
 Category: technology
-URL: https://mistral.ai/news/mistral-5
-Published: 2026-12-17T18:33:57+00:00
+URL: https://github.com/emberian/swarmholler
+Published: 2026-12-18T18:04:36+00:00
 
-Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1448 # Comments: 354
+"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex." Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 312 # Comments: 22
 
-Magnolia, a free post-quantum CA operated in Europe
+Anna's Archive Torrent Swarm Triage
 Source: Hacker News RSS
 Category: technology
-URL: https://blog.magnolia-ca.eu/hello
-Published: 2026-12-17T20:30:57+00:00
+URL: https://project-elyx.github.io/ATor
+Published: 2026-12-18T18:06:01+00:00
 
-Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 400 # Comments: 50
+Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1229 # Comments: 333
 
-Keycloak authentication bypass/account takeover vulnerability
+Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
 Source: Hacker News RSS
 Category: technology
-URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227
-Published: 2026-12-17T20:44:55+00:00
+URL: https://github.com/V3sr/chonk.cpp
+Published: 2026-12-18T19:57:18+00:00
 
-https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 397 # Comments: 125
+Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 321 # Comments: 100
 
-Pangram Bounty Claimed
+Bongo Cat
 Source: Hacker News RSS
 Category: technology
-URL: https://www.pangram.com/blog/false-positive-bounty-update-2026
-Published: 2026-12-17T22:46:08+00:00
+URL: https://bongo.cat/
+Published: 2026-12-18T20:06:49+00:00
 
-Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 245 # Comments: 188
+Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 311 # Comments: 57
 
-Π1: Expanding the Horizon of Physical Autonomy
+New versions of CockroachDB are going to be closed source
 Source: Hacker News RSS
 Category: technology
-URL: https://www.pi.website/blog/pi1
-Published: 2026-12-18T00:32:18+00:00
+URL: https://www.cockroachlabs.com/blog/source-code-protection
+Published: 2026-12-18T20:50:26+00:00
 
-Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 127 # Comments: 48
+Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 374 # Comments: 224
 
-Mathocalypse Tracker
+Redis confirms GitHub breach: Hijacked accounts hit signing key
 Source: Hacker News RSS
 Category: technology
-URL: https://defensesindepth.bio/mathocalypse-tracker
-Published: 2026-12-18T00:33:39+00:00
+URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key
+Published: 2026-12-18T20:56:56+00:00
 
-Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 172 # Comments: 134
+Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 292 # Comments: 115
 
-GCC, Clang and Rust string sorting is quadratically slow
+Muse Glimmer 1.5
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/tczajka/slow-sort
-Published: 2026-12-18T02:14:33+00:00
+URL: https://dev.meta.ai/models/muse-glimmer
+Published: 2026-12-18T21:24:54+00:00
 
-Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 83 # Comments: 38
+https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 582 # Comments: 177
 
-Formally Verifying Signal's Security at the Machine-Code Level
+GTA VI Now Playable at 30 FPS on Linux
 Source: Hacker News RSS
 Category: technology
-URL: https://arxiv.org/abs/2612.26424
-Published: 2026-12-18T02:53:49+00:00
+URL: https://portwatch-vi.xyz/
+Published: 2026-12-18T21:47:17+00:00
 
-Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 128 # Comments: 27
+Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 493 # Comments: 430
 
-My first hardware project in Shenzhen
+Next-token prediction in 0.76 milliseconds on a single CPU core
 Source: Hacker News RSS
 Category: technology
-URL: https://livingmechanisms.com/blog/piaf-in-shenzhen
-Published: 2026-12-18T03:26:32+00:00
+URL: https://arxiv.org/abs/2612.28930
+Published: 2026-12-18T22:32:29+00:00
 
-Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 122 # Comments: 56
+Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 90 # Comments: 9
 
-Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
+Three bugs in Anthropic's verified Rattle parser
 Source: Hacker News RSS
 Category: technology
-URL: https://www.gr.inc/releases/relic
-Published: 2026-12-18T04:32:10+00:00
+URL: https://modulovalue.com/blog/bugs-in-a-verified-parser
+Published: 2026-12-18T23:17:24+00:00
 
-Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 73 # Comments: 30
+Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 487 # Comments: 123
 
-The Hacker News community in your city
+Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
 Source: Hacker News RSS
 Category: technology
-URL: https://meet.hn/
-Published: 2026-12-18T04:55:30+00:00
+URL: https://weirdware.io/aurora/cyberpunk-performance.html
+Published: 2026-12-19T01:31:44+00:00
 
-Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 511 # Comments: 178
+Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 283 # Comments: 150
 
-Open-source ~30 MB Go alternative to OpenAI Skydive
+Expanding our safeguards on AI research
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/web-casa/divemakeup
-Published: 2026-12-18T05:30:04+00:00
+URL: https://www.anthropic.com/news/expanding-safeguards-ai-research
+Published: 2026-12-19T01:45:19+00:00
 
-Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 155 # Comments: 74
+Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 558 # Comments: 582
 
-NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
+Ask HN: How can one help improve open models?
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/jonathanmuller/NoModem
-Published: 2026-12-18T05:40:48+00:00
+URL: https://news.ycombinator.com/item?id=50960937
+Published: 2026-12-19T03:07:18+00:00
 
-Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 334 # Comments: 88
+in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 281 # Comments: 92
 
-Lies, Damned Lies, and AI Benchmarks
+Gitlab.com now supports post-quantum SSH keys
 Source: Hacker News RSS
 Category: technology
-URL: https://hamel.dev/blog/posts/benchmarks
-Published: 2026-12-18T08:44:07+00:00
+URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh
+Published: 2026-12-19T03:32:27+00:00
 
-Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 143 # Comments: 47
+Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 121 # Comments: 12
 
-Show HN: Fredrin.com – The Multiplayer Software Factory
+“Reject all” didn’t stop tracking on popular websites where the click worked
 Source: Hacker News RSS
 Category: technology
-URL: https://www.fredrin.com/
-Published: 2026-12-18T08:48:20+00:00
+URL: https://opendingo.com/research/2026-11-popular-websites
+Published: 2026-12-19T05:17:10+00:00
 
-Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 27 # Comments: 18
+Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 299 # Comments: 144
 
-IP address retention by ISPs approved in Germany
+Show HN: ML News – Hacker News for machine learning related content
 Source: Hacker News RSS
 Category: technology
-URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328
-Published: 2026-12-18T11:30:32+00:00
+URL: https://mlnews.fyi/
+Published: 2026-12-19T07:25:36+00:00
 
-Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 119 # Comments: 71
+I'm learning ML at the moment + having fun creating "news" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2 . * A place to quickly see OpenRouter's latest traffic + spend stats: https://mlnews.fyi/?mltab=traffic Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert). For example, this paper: https://arxiv.org/abs/2612.09835 (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation. Comes with this simple explainer, which at least teaches you something basic/new: https://smalldocs.org/p/words-as-coordinates-simple-visual-e... Comments URL: https://news.ycombinator.com/item?id=50962553 Points: 12 # Comments: 8
 
-Glasskube (YC S24) Is Hiring a Founding GTM in Chicago
+Wix refunded my com domain transfer, locked my account, and now claims ownership
 Source: Hacker News RSS
 Category: technology
-URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm
-Published: 2026-12-18T12:01:11+00:00
+URL: https://news.ycombinator.com/item?id=50962809
+Published: 2026-12-19T08:04:59+00:00
 
-Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0
+I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code). I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix. _Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._ Has anyone resolved a similar registrar lockout issue? Comments URL: https://news.ycombinator.com/item?id=50962809 Points: 255 # Comments: 30
