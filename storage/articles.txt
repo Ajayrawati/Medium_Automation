@@ -1,72 +1,23 @@
-HKUDS / Vibe-Trading
+MengTo / Skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/HKUDS/Vibe-Trading
+URL: https://github.com/MengTo/Skills
 
-"Vibe-Trading: Your Personal Trading Agent"
+Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
-google-gemini / gemini-skills
+ZhuLinsen / daily_stock_analysis
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/google-gemini/gemini-skills
+URL: https://github.com/ZhuLinsen/daily_stock_analysis
 
-Skills for the Gemini API, SDK and model/agent interactions
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
-immich-app / immich
+deepseek-ai / 3FS
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/immich-app/immich
+URL: https://github.com/deepseek-ai/3FS
 
-High performance self-hosted photo and video management solution.
-
-seemoo-lab / openhaystack
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/seemoo-lab/openhaystack
-
-Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-
-0x4m4 / hexstrike-ai
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/0x4m4/hexstrike-ai
-
-HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-
-antirez / ds4
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/antirez/ds4
-
-DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-
-NVIDIA / physicsnemo
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/NVIDIA/physicsnemo
-
-PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-
-fastrepl / anarlog
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/fastrepl/anarlog
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-commaai / openpilot
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/commaai/openpilot
-
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-
-mattpocock / skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/mattpocock/skills
-
-Skills for Real Engineers. Straight from my .agents directory.
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 HiveForensics-AI / knolo-core
 Source: GitHub Trending
@@ -75,19 +26,68 @@ URL: https://github.com/HiveForensics-AI/knolo-core
 
 The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 
-sickn33 / agentic-awesome-skills
+HuskerMinion / techo5
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/sickn33/agentic-awesome-skills
+URL: https://github.com/HuskerMinion/techo5
 
-3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
 
-Leonxlnx / cinetic
+1jehuang / jcode
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Leonxlnx/cinetic
+URL: https://github.com/1jehuang/jcode
 
-Cinematic launch films and motion design from code, directed by your coding agent.
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+affaan-m / ECC
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/affaan-m/ECC
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+scenario-labs / skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/scenario-labs/skills
+
+Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+
+NVIDIA / garak
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/NVIDIA/garak
+
+the LLM vulnerability scanner
+
+HKUDS / Vibe-Trading
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/HKUDS/Vibe-Trading
+
+"Vibe-Trading: Your Personal Trading Agent"
+
+fastrepl / anarlog
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/fastrepl/anarlog
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+debpalash / VoiceStudio
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/debpalash/VoiceStudio
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+openhackai / OpenHack
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/openhackai/OpenHack
+
+The #1 Open Source Pentest Harness
 
 google / GNM
 Source: GitHub Trending
@@ -96,211 +96,218 @@ URL: https://github.com/google/GNM
 
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-FLAME: Modified LAME MP3 encoder
+Leonxlnx / cinetic
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Leonxlnx/cinetic
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+sickn33 / agentic-awesome-skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/sickn33/agentic-awesome-skills
+
+3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+Mistral 5 Architecture Notes
 Source: Hacker News
 Category: technology
-URL: https://github.com/marcoarment/flame
-Published: 2026-12-18T01:47:45+00:00
-Score: 200
+URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+Published: 2026-12-18T14:51:24+00:00
+Score: 555
 
-Great Stalacpipe Organ
+Good Rag: Typography details and meticulous typesetting
 Source: Hacker News
 Category: technology
-URL: https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ
-Published: 2026-12-18T11:46:35+00:00
-Score: 3
+URL: https://goodrag.design/
+Published: 2026-12-19T00:03:29+00:00
+Score: 55
 
-City Wikis could make the internet kinda fun again
+Ask HN: What are your predictions for 2027?
 Source: Hacker News
 Category: technology
-URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
-Published: 2026-12-18T18:47:10+00:00
-Score: 303
+URL: https://news.ycombinator.com/item?id=50977627
+Published: 2026-12-20T15:06:01+00:00
+Score: 698
 
-Show HN: Tiny Camera with Lidar and SLAM for drones and robots
+Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)
 Source: Hacker News
 Category: technology
-URL: https://mightycamera.com/pro
-Published: 2026-12-17T17:41:40+00:00
-Score: 22
+URL: https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be
+Published: 2026-12-20T19:33:52+00:00
+Score: 20
 
-Show HN: Supergif – Rethinking GIF compression 38 years later
+The Anti-Singularity
 Source: Hacker News
 Category: technology
-URL: https://github.com/jordanful/supergif
-Published: 2026-12-18T13:13:40+00:00
-Score: 65
+URL: https://www.math.columbia.edu/~woit/wordpress?p=16057
+Published: 2026-12-21T14:56:45+00:00
+Score: 5
 
-The reconstructed Simula 1986 standard is now available
+Formal Methods Theater
 Source: Hacker News
 Category: technology
-URL: https://news.ycombinator.com/item?id=50929628
-Published: 2026-12-17T02:15:52+00:00
-Score: 92
+URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater
+Published: 2026-12-18T14:58:17+00:00
+Score: 261
 
-We Still Need to Memorise
-Source: Hacker News
-Category: technology
-URL: https://www.dcaulfield.com/memorisation-chatgpt
-Published: 2026-12-18T00:31:00+00:00
-Score: 56
-
-Woman experienced 'hibernation-like' state in winter for more than 30 years
+Mixture-of-Loops Transformer
 Source: Hacker News RSS
 Category: technology
-URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter
-Published: 2026-12-19T03:48:35+00:00
+URL: https://arxiv.org/abs/2611.34923
+Published: 2026-12-20T22:37:03+00:00
 
-Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 359 # Comments: 185
+Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 153 # Comments: 9
 
-Anthropic is becoming one of the greatest threats to scientific freedom
+Unexpected goal drift during use of an internal model
 Source: Hacker News RSS
 Category: technology
-URL: https://twitter.com/mark_k/status/2134189805395120497
-Published: 2026-12-19T14:06:24+00:00
+URL: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case
+Published: 2026-12-20T23:00:07+00:00
 
-See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2531 # Comments: 855
+https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 473 # Comments: 494
 
-What code looks like when you're blind
+Japan's smartphone act at one year: app fees fall, 4% switched browser or search
 Source: Hacker News RSS
 Category: technology
-URL: https://quin.fyi/posts/what-code-looks-like.html
-Published: 2026-12-19T14:10:05+00:00
+URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+Published: 2026-12-21T00:22:16+00:00
 
-Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 398 # Comments: 46
+Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 258 # Comments: 105
 
-1Password to stop using Linux devices after fake job interview led to breach
+The digital library of inscriptions and calligraphies
 Source: Hacker News RSS
 Category: technology
-URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
-Published: 2026-12-19T15:15:45+00:00
+URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en
+Published: 2026-12-21T00:29:23+00:00
 
-Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 388 # Comments: 356
+Article URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en Comments URL: https://news.ycombinator.com/item?id=50983544 Points: 9 # Comments: 1
 
-MIT + NO CLAUDE License (MITNC-1.0)
+Yubikey-Agent, Now with Post-Quantum SSH Keys
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/the-shop/mitnc
-Published: 2026-12-19T16:14:51+00:00
+URL: https://words.filippo.io/yubikey-agent-pqc
+Published: 2026-12-21T01:59:29+00:00
 
-Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1958 # Comments: 457
+Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 158 # Comments: 33
 
-Brilliant computer chip Diné weaving
+Free the Firmware
 Source: Hacker News RSS
 Category: technology
-URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
-Published: 2026-12-19T17:58:06+00:00
+URL: https://freethefirmware.org/
+Published: 2026-12-21T07:45:21+00:00
 
-Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 173 # Comments: 19
+Article URL: https://freethefirmware.org/ Comments URL: https://news.ycombinator.com/item?id=50987260 Points: 62 # Comments: 21
 
-Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
+We Investigated Modern Slavery for 4 Years. It's Worse [video]
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50968353
-Published: 2026-12-19T18:29:30+00:00
+URL: https://www.youtube.com/watch?v=A2WoI4e50XU
+Published: 2026-12-21T09:02:41+00:00
 
-I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code. Comments URL: https://news.ycombinator.com/item?id=50968353 Points: 1539 # Comments: 476
+Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 136 # Comments: 71
 
-Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
+To Anthropic: "Not a great way for paying back what you learned from others"
 Source: Hacker News RSS
 Category: technology
-URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html
-Published: 2026-12-19T20:02:01+00:00
+URL: https://twitter.com/arthurmensch/status/2134902728568774739
+Published: 2026-12-21T09:32:34+00:00
 
-Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 111 # Comments: 8
+Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 885 # Comments: 363
 
-Don't pay Claude API rates
+Working on Servo and improving the web platform for everyone
 Source: Hacker News RSS
 Category: technology
-URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
-Published: 2026-12-19T22:47:07+00:00
+URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone
+Published: 2026-12-21T09:47:28+00:00
 
-Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 816 # Comments: 379
+Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 269 # Comments: 91
 
-The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
 Source: Hacker News RSS
 Category: technology
-URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
-Published: 2026-12-20T00:59:15+00:00
+URL: https://actionmeshv2.rsabathier.com/
+Published: 2026-12-21T12:01:44+00:00
 
-https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 286 # Comments: 233
+Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 82 # Comments: 15
 
-Claudnt: A chatbot that refuses every request
+Meta Spies on Muse Conversations
 Source: Hacker News RSS
 Category: technology
-URL: https://www.daniellitt.com/research-preview
-Published: 2026-12-20T02:16:33+00:00
+URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
+Published: 2026-12-21T12:23:01+00:00
 
-Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 332 # Comments: 58
+Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 200 # Comments: 82
 
-Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
+I am not afraid for the future of mathematics
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/gianklug/esp-dect
-Published: 2026-12-20T02:43:03+00:00
+URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics
+Published: 2026-12-21T12:25:03+00:00
 
-Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 110 # Comments: 32
+Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 40 # Comments: 36
 
-Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+Brain adapts to robotic 'Third Thumb' almost instantly, study finds
 Source: Hacker News RSS
 Category: technology
-URL: https://compute.cheap/models/deepseek-v4-1-flash
-Published: 2026-12-20T02:44:21+00:00
+URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
+Published: 2026-12-21T12:54:46+00:00
 
-Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 455 # Comments: 209
+Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 140 # Comments: 44
 
-AMD's Venice SoC: Navigating the Data Canals
+GPT‑Ada helps physicists make progress on decades-old problems
 Source: Hacker News RSS
 Category: technology
-URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data
-Published: 2026-12-20T03:36:13+00:00
+URL: https://openai.com/index/gpt-ada-physics
+Published: 2026-12-21T13:56:21+00:00
 
-Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 74 # Comments: 20
+Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 66 # Comments: 17
 
-TypeScript's new Content Mapper API is a big deal
+OpenAI Voyager announced
 Source: Hacker News RSS
 Category: technology
-URL: https://colinhacks.com/essays/typescript-content-mappers
-Published: 2026-12-20T07:48:49+00:00
+URL: https://openai.com/index/voyager
+Published: 2026-12-21T13:58:01+00:00
 
-Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 227 # Comments: 57
+Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 203 # Comments: 163
 
-Can Archives Remain Open in the Age of AI?
+Darktable 5.8.0 Released
 Source: Hacker News RSS
 Category: technology
-URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai
-Published: 2026-12-20T07:51:46+00:00
+URL: https://www.darktable.org/2026/12/darktable-5.8.0-released
+Published: 2026-12-21T14:25:54+00:00
 
-Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 12 # Comments: 2
+Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 34 # Comments: 13
 
-Show HN: A web browser for going down rabbit holes
+A Protein-Folding Expert Would Like a Word with Mathematicians
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=50975131
-Published: 2026-12-20T09:50:06+00:00
+URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214
+Published: 2026-12-21T14:31:34+00:00
 
-Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter "Focus mode" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place. I'd love to hear what you think, good or bad! Comments URL: https://news.ycombinator.com/item?id=50975131 Points: 97 # Comments: 52
+Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 51 # Comments: 5
 
-Google confirms sign-in requirement for extensive search results
+Anthropic Wants to End Humanity's Good Fortunes
 Source: Hacker News RSS
 Category: technology
-URL: https://www.androidauthority.com/google-search-account-comment-3747661
-Published: 2026-12-20T10:19:42+00:00
+URL: https://simmsreeve.com/blog/lucky
+Published: 2026-12-21T14:47:45+00:00
 
-Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 35 # Comments: 6
+Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 34 # Comments: 7
 
-US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+The Psychological Operation of Sentient Artificial Intelligence
 Source: Hacker News RSS
 Category: technology
-URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388
-Published: 2026-12-20T10:44:11+00:00
+URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence
+Published: 2026-12-21T14:47:59+00:00
 
-Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 30 # Comments: 7
+Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 3 # Comments: 0
 
-Cloudflare blocks users who try to avoid being fingerprinted
+OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'
 Source: Hacker News RSS
 Category: technology
-URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
-Published: 2026-12-20T11:13:15+00:00
+URL: https://www.wsj.com/tech/ai/openai-model-pause-72e3149b
+Published: 2026-12-21T14:51:10+00:00
 
-Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 57 # Comments: 23
+Article URL: https://www.wsj.com/tech/ai/openai-model-pause-72e3149b Comments URL: https://news.ycombinator.com/item?id=50991407 Points: 5 # Comments: 2

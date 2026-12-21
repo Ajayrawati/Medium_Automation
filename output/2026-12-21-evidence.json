@@ -1,0 +1,81 @@
+{
+  "topic": "News.ycombinator.com Points Item",
+  "topic_key": "news.ycombinator.com-points-item",
+  "confidence": 87.79,
+  "score_breakdown": {
+    "source_quality": 65.0,
+    "corroboration": 100.0,
+    "recency": 91.45,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.79,
+  "evidence": [
+    {
+      "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "publisher": "www.wsj.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-21T15:32:16.584706+00:00"
+    },
+    {
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "publisher": "sk500.online",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-21T15:32:17.212266+00:00"
+    },
+    {
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "publisher": "simmsreeve.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-21T15:32:17.347964+00:00"
+    },
+    {
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "publisher": "www.quantamagazine.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-21T15:32:17.505310+00:00"
+    },
+    {
+      "title": "Darktable 5.8.0 Released",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "publisher": "www.darktable.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-21T15:32:18.256080+00:00"
+    },
+    {
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "publisher": "openai.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-21T15:32:18.425397+00:00"
+    }
+  ]
+}
