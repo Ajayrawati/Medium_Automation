@@ -1,37 +1,51 @@
-MengTo / Skills
+Leonxlnx / cinetic
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/MengTo/Skills
+URL: https://github.com/Leonxlnx/cinetic
 
-Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+Cinematic launch films and motion design from code, directed by your coding agent.
 
-ZhuLinsen / daily_stock_analysis
+vitejs / vite
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/ZhuLinsen/daily_stock_analysis
+URL: https://github.com/vitejs/vite
 
-LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+Next generation frontend tooling. It's fast!
 
-deepseek-ai / 3FS
+Jakubantalik / transitions.dev
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/deepseek-ai/3FS
+URL: https://github.com/Jakubantalik/transitions.dev
 
-A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 
-HiveForensics-AI / knolo-core
+earendil-works / pi
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/HiveForensics-AI/knolo-core
+URL: https://github.com/earendil-works/pi
 
-The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
-HuskerMinion / techo5
+fastrepl / anarlog
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/HuskerMinion/techo5
+URL: https://github.com/fastrepl/anarlog
 
-Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+nextlevelbuilder / ui-ux-pro-max-skill
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+twbs / bootstrap
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/twbs/bootstrap
+
+The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
 
 1jehuang / jcode
 Source: GitHub Trending
@@ -40,19 +54,31 @@ URL: https://github.com/1jehuang/jcode
 
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
-affaan-m / ECC
+MengTo / Skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/affaan-m/ECC
+URL: https://github.com/MengTo/Skills
 
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
-scenario-labs / skills
+openhackai / OpenHack
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/scenario-labs/skills
+URL: https://github.com/openhackai/OpenHack
 
-Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+The #1 Open Source Pentest Harness
+
+alibaba / open-code-review
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/alibaba/open-code-review
+
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+
+google-research / harness2
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/google-research/harness2
 
 NVIDIA / garak
 Source: GitHub Trending
@@ -68,26 +94,33 @@ URL: https://github.com/HKUDS/Vibe-Trading
 
 "Vibe-Trading: Your Personal Trading Agent"
 
-fastrepl / anarlog
+sickn33 / agentic-awesome-skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/fastrepl/anarlog
+URL: https://github.com/sickn33/agentic-awesome-skills
 
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
-debpalash / VoiceStudio
+google / skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/debpalash/VoiceStudio
+URL: https://github.com/google/skills
 
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+Agent Skills for Google products and technologies
 
-openhackai / OpenHack
+kalil0321 / reverse-api-engineer
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/openhackai/OpenHack
+URL: https://github.com/kalil0321/reverse-api-engineer
 
-The #1 Open Source Pentest Harness
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+deepseek-ai / 3FS
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/deepseek-ai/3FS
+
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 google / GNM
 Source: GitHub Trending
@@ -96,218 +129,204 @@ URL: https://github.com/google/GNM
 
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-Leonxlnx / cinetic
+NVIDIA / NOCA
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Leonxlnx/cinetic
+URL: https://github.com/NVIDIA/NOCA
 
-Cinematic launch films and motion design from code, directed by your coding agent.
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
-sickn33 / agentic-awesome-skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/sickn33/agentic-awesome-skills
-
-3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-Mistral 5 Architecture Notes
+Show HN: Free EU stock prices API thanks to EU reg. MiFID II
 Source: Hacker News
 Category: technology
-URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
-Published: 2026-12-18T14:51:24+00:00
-Score: 555
+URL: https://sparcero.com/apis/eu-uk-exchanges
+Published: 2026-12-21T08:55:01+00:00
+Score: 252
 
-Good Rag: Typography details and meticulous typesetting
+26,435 numbers: how small a neural TTS can get
 Source: Hacker News
 Category: technology
-URL: https://goodrag.design/
-Published: 2026-12-19T00:03:29+00:00
-Score: 55
+URL: https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get
+Published: 2026-12-20T22:49:13+00:00
+Score: 8
 
-Ask HN: What are your predictions for 2027?
+Upload your agent logs to accelerate open-source LLM research
 Source: Hacker News
 Category: technology
-URL: https://news.ycombinator.com/item?id=50977627
-Published: 2026-12-20T15:06:01+00:00
-Score: 698
+URL: https://commontraces.org/
+Published: 2026-12-21T19:52:37+00:00
+Score: 846
 
-Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)
+Simulated Violin
 Source: Hacker News
 Category: technology
-URL: https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be
-Published: 2026-12-20T19:33:52+00:00
-Score: 20
+URL: https://www.virtu.is/p/simulated-violin
+Published: 2026-12-21T10:33:00+00:00
+Score: 91
 
-The Anti-Singularity
+Opus 5.6 and Sonnet 5.6
 Source: Hacker News
 Category: technology
-URL: https://www.math.columbia.edu/~woit/wordpress?p=16057
-Published: 2026-12-21T14:56:45+00:00
-Score: 5
+URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Published: 2026-12-21T19:36:02+00:00
+Score: 1231
 
-Formal Methods Theater
-Source: Hacker News
-Category: technology
-URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater
-Published: 2026-12-18T14:58:17+00:00
-Score: 261
-
-Mixture-of-Loops Transformer
+"I can't give you that tokenizer"
 Source: Hacker News RSS
 Category: technology
-URL: https://arxiv.org/abs/2611.34923
-Published: 2026-12-20T22:37:03+00:00
+URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+Published: 2026-12-21T23:34:20+00:00
 
-Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 153 # Comments: 9
+Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 2429 # Comments: 681
 
-Unexpected goal drift during use of an internal model
+Apple Container (2025)
 Source: Hacker News RSS
 Category: technology
-URL: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case
-Published: 2026-12-20T23:00:07+00:00
+URL: https://github.com/apple/container
+Published: 2026-12-21T23:42:42+00:00
 
-https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 473 # Comments: 494
+Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 241 # Comments: 56
 
-Japan's smartphone act at one year: app fees fall, 4% switched browser or search
+Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 Source: Hacker News RSS
 Category: technology
-URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
-Published: 2026-12-21T00:22:16+00:00
+URL: https://simonwillison.net/2026/Dec/21/claude-5-6
+Published: 2026-12-22T00:09:39+00:00
 
-Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 258 # Comments: 105
+Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 576 # Comments: 89
 
-The digital library of inscriptions and calligraphies
+Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
 Source: Hacker News RSS
 Category: technology
-URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en
-Published: 2026-12-21T00:29:23+00:00
+URL: https://mesmer.tools/free-tools/tts-generator
+Published: 2026-12-22T00:48:53+00:00
 
-Article URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en Comments URL: https://news.ycombinator.com/item?id=50983544 Points: 9 # Comments: 1
+Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 207 # Comments: 43
 
-Yubikey-Agent, Now with Post-Quantum SSH Keys
+Kimi K3.2 Flash
 Source: Hacker News RSS
 Category: technology
-URL: https://words.filippo.io/yubikey-agent-pqc
-Published: 2026-12-21T01:59:29+00:00
+URL: https://www.kimi.ai/blog/kimi-k3-2-flash
+Published: 2026-12-22T02:10:43+00:00
 
-Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 158 # Comments: 33
+Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 744 # Comments: 145
 
-Free the Firmware
+DeepSeek prices may be causing Anthropic to influence government regulations
 Source: Hacker News RSS
 Category: technology
-URL: https://freethefirmware.org/
-Published: 2026-12-21T07:45:21+00:00
+URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic
+Published: 2026-12-22T02:18:16+00:00
 
-Article URL: https://freethefirmware.org/ Comments URL: https://news.ycombinator.com/item?id=50987260 Points: 62 # Comments: 21
+Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 887 # Comments: 447
 
-We Investigated Modern Slavery for 4 Years. It's Worse [video]
+Anthropic and Opus 5.6 safeguards block researching your own family tree
 Source: Hacker News RSS
 Category: technology
-URL: https://www.youtube.com/watch?v=A2WoI4e50XU
-Published: 2026-12-21T09:02:41+00:00
+URL: https://news.ycombinator.com/item?id=51000903
+Published: 2026-12-22T02:25:42+00:00
 
-Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 136 # Comments: 71
+Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 "Opus 5.6's safeguards stopped the response above" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 637 # Comments: 96
 
-To Anthropic: "Not a great way for paying back what you learned from others"
+A map of almost 40k places in the US that have been renamed
 Source: Hacker News RSS
 Category: technology
-URL: https://twitter.com/arthurmensch/status/2134902728568774739
-Published: 2026-12-21T09:32:34+00:00
+URL: https://www.beautifulpublicdata.com/places-renamed
+Published: 2026-12-22T02:39:45+00:00
 
-Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 885 # Comments: 363
+Article URL: https://www.beautifulpublicdata.com/places-renamed/ Comments URL: https://news.ycombinator.com/item?id=51001011 Points: 39 # Comments: 39
 
-Working on Servo and improving the web platform for everyone
+Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
 Source: Hacker News RSS
 Category: technology
-URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone
-Published: 2026-12-21T09:47:28+00:00
+URL: https://github.com/day50-dev/unrefuse
+Published: 2026-12-22T03:39:25+00:00
 
-Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 269 # Comments: 91
+Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 110 # Comments: 14
 
-ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
+A simple shot shows promise to reverse osteoarthritis within weeks
 Source: Hacker News RSS
 Category: technology
-URL: https://actionmeshv2.rsabathier.com/
-Published: 2026-12-21T12:01:44+00:00
+URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks
+Published: 2026-12-22T05:48:35+00:00
 
-Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 82 # Comments: 15
+Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 159 # Comments: 38
 
-Meta Spies on Muse Conversations
+Claude won't finish an XSS audit on my own website without “Defense Access”
 Source: Hacker News RSS
 Category: technology
-URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
-Published: 2026-12-21T12:23:01+00:00
+URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+Published: 2026-12-22T06:05:14+00:00
 
-Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 200 # Comments: 82
+Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1065 # Comments: 282
 
-I am not afraid for the future of mathematics
+Ask HN: Where did you move to from Claude Code
 Source: Hacker News RSS
 Category: technology
-URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics
-Published: 2026-12-21T12:25:03+00:00
+URL: https://news.ycombinator.com/item?id=51002896
+Published: 2026-12-22T07:21:28+00:00
 
-Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 40 # Comments: 36
+For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 677 # Comments: 307
 
-Brain adapts to robotic 'Third Thumb' almost instantly, study finds
+Zotero 11
 Source: Hacker News RSS
 Category: technology
-URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds
-Published: 2026-12-21T12:54:46+00:00
+URL: https://www.zotero.org/blog/zotero-11
+Published: 2026-12-22T07:32:58+00:00
 
-Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 140 # Comments: 44
+Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 76 # Comments: 7
 
-GPT‑Ada helps physicists make progress on decades-old problems
+I'm canceling my Anthropic Max subscription
 Source: Hacker News RSS
 Category: technology
-URL: https://openai.com/index/gpt-ada-physics
-Published: 2026-12-21T13:56:21+00:00
+URL: https://news.ycombinator.com/item?id=51002983
+Published: 2026-12-22T07:34:38+00:00
 
-Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 66 # Comments: 17
+In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 751 # Comments: 187
 
-OpenAI Voyager announced
+Ask HN: Any way we could have an additional, non-AI frontpage?
 Source: Hacker News RSS
 Category: technology
-URL: https://openai.com/index/voyager
-Published: 2026-12-21T13:58:01+00:00
+URL: https://news.ycombinator.com/item?id=51004044
+Published: 2026-12-22T09:36:14+00:00
 
-Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 203 # Comments: 163
+Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 677 # Comments: 295
 
-Darktable 5.8.0 Released
+Astra Refuses to Write Code
 Source: Hacker News RSS
 Category: technology
-URL: https://www.darktable.org/2026/12/darktable-5.8.0-released
-Published: 2026-12-21T14:25:54+00:00
+URL: https://news.ycombinator.com/item?id=51004152
+Published: 2026-12-22T09:46:26+00:00
 
-Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 34 # Comments: 13
+This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working together, this is where we are today. Comments URL: https://news.ycombinator.com/item?id=51004152 Points: 132 # Comments: 58
 
-A Protein-Folding Expert Would Like a Word with Mathematicians
+A Little Gift: Inboxctl
 Source: Hacker News RSS
 Category: technology
-URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214
-Published: 2026-12-21T14:31:34+00:00
+URL: https://xlii.space/eng/little-gift-inboxctl
+Published: 2026-12-22T10:27:33+00:00
 
-Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 51 # Comments: 5
+Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 46 # Comments: 21
 
-Anthropic Wants to End Humanity's Good Fortunes
+Bosch launches official heat pump APIs for local and remote access
 Source: Hacker News RSS
 Category: technology
-URL: https://simmsreeve.com/blog/lucky
-Published: 2026-12-21T14:47:45+00:00
+URL: https://developer.bosch-homecomfortgroup.com/
+Published: 2026-12-22T11:36:06+00:00
 
-Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 34 # Comments: 7
+Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 115 # Comments: 55
 
-The Psychological Operation of Sentient Artificial Intelligence
+A Language Model Built by Hand
 Source: Hacker News RSS
 Category: technology
-URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence
-Published: 2026-12-21T14:47:59+00:00
+URL: https://www.vals.ai/research/hand-built-language-model
+Published: 2026-12-22T11:50:33+00:00
 
-Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 3 # Comments: 0
+Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 36 # Comments: 8
 
-OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'
+Linux on Apple Silicon M1-M6
 Source: Hacker News RSS
 Category: technology
-URL: https://www.wsj.com/tech/ai/openai-model-pause-72e3149b
-Published: 2026-12-21T14:51:10+00:00
+URL: https://aurorasilicon.org/
+Published: 2026-12-22T13:38:26+00:00
 
-Article URL: https://www.wsj.com/tech/ai/openai-model-pause-72e3149b Comments URL: https://news.ycombinator.com/item?id=50991407 Points: 5 # Comments: 2
+Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 25 # Comments: 14

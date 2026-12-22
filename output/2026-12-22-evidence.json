@@ -1,0 +1,81 @@
+{
+  "topic": "Points Item Url",
+  "topic_key": "points-item-url",
+  "confidence": 84.88,
+  "score_breakdown": {
+    "source_quality": 65.19,
+    "corroboration": 100.0,
+    "recency": 76.59,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 94.88,
+  "evidence": [
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publisher": "www.anthropic.com",
+      "source": "Hacker News",
+      "reliability": 0.6,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-22T14:09:28.470470+00:00"
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "publisher": "sparcero.com",
+      "source": "Hacker News",
+      "reliability": 0.6,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-22T14:09:29.160421+00:00"
+    },
+    {
+      "title": "26,435 numbers: how small a neural TTS can get",
+      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+      "publisher": "ampixa.com",
+      "source": "Hacker News",
+      "reliability": 0.6,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-22T14:09:29.726109+00:00"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "publisher": "aurorasilicon.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-22T14:09:29.835070+00:00"
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "publisher": "www.vals.ai",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-22T14:09:30.011136+00:00"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "publisher": "developer.bosch-homecomfortgroup.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-22T14:09:30.664741+00:00"
+    }
+  ]
+}
