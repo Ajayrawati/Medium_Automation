@@ -1,3 +1,10 @@
+hacksider / Deep-Live-Cam
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/hacksider/Deep-Live-Cam
+
+real time face swap and one-click video deepfake with only a single image
+
 Leonxlnx / cinetic
 Source: GitHub Trending
 Category: technology
@@ -99,7 +106,7 @@ Source: GitHub Trending
 Category: technology
 URL: https://github.com/sickn33/agentic-awesome-skills
 
-3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 google / skills
 Source: GitHub Trending
@@ -107,13 +114,6 @@ Category: technology
 URL: https://github.com/google/skills
 
 Agent Skills for Google products and technologies
-
-kalil0321 / reverse-api-engineer
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/kalil0321/reverse-api-engineer
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 deepseek-ai / 3FS
 Source: GitHub Trending
@@ -136,197 +136,190 @@ URL: https://github.com/NVIDIA/NOCA
 
 NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
-Show HN: Free EU stock prices API thanks to EU reg. MiFID II
+Claude 5.6 kills guaranteed JSON outputs and bills you when it fails
 Source: Hacker News
 Category: technology
-URL: https://sparcero.com/apis/eu-uk-exchanges
-Published: 2026-12-21T08:55:01+00:00
-Score: 252
+URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+Published: 2026-12-23T13:19:20+00:00
+Score: 23
 
-26,435 numbers: how small a neural TTS can get
+Verified ZDR
 Source: Hacker News
 Category: technology
-URL: https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get
-Published: 2026-12-20T22:49:13+00:00
-Score: 8
+URL: https://openrouter.ai/blog/announcements/verified-zdr
+Published: 2026-12-22T20:33:31+00:00
+Score: 508
 
-Upload your agent logs to accelerate open-source LLM research
+Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)
 Source: Hacker News
 Category: technology
-URL: https://commontraces.org/
-Published: 2026-12-21T19:52:37+00:00
-Score: 846
+URL: https://upcoder.com/24/merkle-trees-one-key-for-many-signatures
+Published: 2026-12-21T13:45:26+00:00
+Score: 42
 
-Simulated Violin
+Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB
 Source: Hacker News
 Category: technology
-URL: https://www.virtu.is/p/simulated-violin
-Published: 2026-12-21T10:33:00+00:00
-Score: 91
+URL: https://github.com/erfanzar/inferrex
+Published: 2026-12-23T13:43:24+00:00
+Score: 3
 
-Opus 5.6 and Sonnet 5.6
-Source: Hacker News
-Category: technology
-URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-Published: 2026-12-21T19:36:02+00:00
-Score: 1231
-
-"I can't give you that tokenizer"
+Mistral launching new Max-Tier: $1.8k in Vibe usage
 Source: Hacker News RSS
 Category: technology
-URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
-Published: 2026-12-21T23:34:20+00:00
+URL: https://mistral.ai/pricing
+Published: 2026-12-22T22:02:33+00:00
 
-Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 2429 # Comments: 681
+Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 376 # Comments: 108
 
-Apple Container (2025)
+Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/apple/container
-Published: 2026-12-21T23:42:42+00:00
+URL: https://news.ycombinator.com/item?id=51016411
+Published: 2026-12-23T00:28:03+00:00
 
-Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 241 # Comments: 56
+On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 637 # Comments: 70
 
-Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+The bitter lesson is still upon us
 Source: Hacker News RSS
 Category: technology
-URL: https://simonwillison.net/2026/Dec/21/claude-5-6
-Published: 2026-12-22T00:09:39+00:00
+URL: https://plicara.ai/essays/bitter-lesson-still-upon-us
+Published: 2026-12-23T02:59:09+00:00
 
-Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 576 # Comments: 89
+Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 244 # Comments: 138
 
-Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+UTM 5 brings snapshots and disposable VMs to Apple Virtualization
 Source: Hacker News RSS
 Category: technology
-URL: https://mesmer.tools/free-tools/tts-generator
-Published: 2026-12-22T00:48:53+00:00
+URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8
+Published: 2026-12-23T04:44:21+00:00
 
-Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 207 # Comments: 43
+Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 259 # Comments: 23
 
-Kimi K3.2 Flash
+Moonshot Kimi 3.2 Flash
 Source: Hacker News RSS
 Category: technology
-URL: https://www.kimi.ai/blog/kimi-k3-2-flash
-Published: 2026-12-22T02:10:43+00:00
+URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+Published: 2026-12-23T06:27:34+00:00
 
-Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 744 # Comments: 145
+Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 259 # Comments: 77
 
-DeepSeek prices may be causing Anthropic to influence government regulations
+Targeted model compression leads to compute multipliers
 Source: Hacker News RSS
 Category: technology
-URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic
-Published: 2026-12-22T02:18:16+00:00
+URL: https://www.doubleai.com/research/compression-and-mechanistic-intervention
+Published: 2026-12-23T06:36:28+00:00
 
-Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 887 # Comments: 447
+Article URL: https://www.doubleai.com/research/compression-and-mechanistic-intervention Comments URL: https://news.ycombinator.com/item?id=51019239 Points: 76 # Comments: 19
 
-Anthropic and Opus 5.6 safeguards block researching your own family tree
+Using GitHub from IPv6-only hosts
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51000903
-Published: 2026-12-22T02:25:42+00:00
+URL: https://bitblueten.de/posts/2026-01-24-github-ipv6
+Published: 2026-12-23T07:02:00+00:00
 
-Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 "Opus 5.6's safeguards stopped the response above" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 637 # Comments: 96
+Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 108 # Comments: 47
 
-A map of almost 40k places in the US that have been renamed
+Baldur's Gate II
 Source: Hacker News RSS
 Category: technology
-URL: https://www.beautifulpublicdata.com/places-renamed
-Published: 2026-12-22T02:39:45+00:00
+URL: https://www.filfre.net/2026/12/baldurs-gate-ii
+Published: 2026-12-23T07:10:24+00:00
 
-Article URL: https://www.beautifulpublicdata.com/places-renamed/ Comments URL: https://news.ycombinator.com/item?id=51001011 Points: 39 # Comments: 39
+Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 168 # Comments: 67
 
-Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals
+Microsoft's 1.4B Buildings
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/day50-dev/unrefuse
-Published: 2026-12-22T03:39:25+00:00
+URL: https://tech.marksblogg.com/ms-buildings-2026-11.html
+Published: 2026-12-23T07:44:01+00:00
 
-Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 110 # Comments: 14
+Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 120 # Comments: 21
 
-A simple shot shows promise to reverse osteoarthritis within weeks
+Tell HN: Claude Is Stopping My Everything
 Source: Hacker News RSS
 Category: technology
-URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks
-Published: 2026-12-22T05:48:35+00:00
+URL: https://news.ycombinator.com/item?id=51019938
+Published: 2026-12-23T08:07:08+00:00
 
-Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 159 # Comments: 38
+Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release. Comments URL: https://news.ycombinator.com/item?id=51019938 Points: 743 # Comments: 271
 
-Claude won't finish an XSS audit on my own website without “Defense Access”
+Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
 Source: Hacker News RSS
 Category: technology
-URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
-Published: 2026-12-22T06:05:14+00:00
+URL: https://news.ycombinator.com/item?id=51020354
+Published: 2026-12-23T08:57:45+00:00
 
-Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1065 # Comments: 282
+I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains! But I can also see that the good intentions of "AI safety" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control. Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of "safe" AI models get to run as the interface / OS on your devices. Now only the "safe" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run. But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict... And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours. Refusals in chat will eventually become refusals of access to computers and the internet. When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior? I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage? If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom. Comments URL: https://news.ycombinator.com/item?id=51020354 Points: 237 # Comments: 144
 
-Ask HN: Where did you move to from Claude Code
+The PhD System in Mathematics
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51002896
-Published: 2026-12-22T07:21:28+00:00
+URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab
+Published: 2026-12-23T09:36:47+00:00
 
-For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 677 # Comments: 307
+Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 84 # Comments: 43
 
-Zotero 11
+How the Clipboard Works (2022)
 Source: Hacker News RSS
 Category: technology
-URL: https://www.zotero.org/blog/zotero-11
-Published: 2026-12-22T07:32:58+00:00
+URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works
+Published: 2026-12-23T10:34:21+00:00
 
-Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 76 # Comments: 7
+Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 34 # Comments: 3
 
-I'm canceling my Anthropic Max subscription
+Ask HN: What is your experience with DeepSeek harness?
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51002983
-Published: 2026-12-22T07:34:38+00:00
+URL: https://news.ycombinator.com/item?id=51021542
+Published: 2026-12-23T11:29:39+00:00
 
-In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 751 # Comments: 187
+It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 55 # Comments: 41
 
-Ask HN: Any way we could have an additional, non-AI frontpage?
+We found two security vulnerabilities in PewDiePie's Odysseus AI workspace
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51004044
-Published: 2026-12-22T09:36:14+00:00
+URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace
+Published: 2026-12-23T11:41:05+00:00
 
-Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 677 # Comments: 295
+Article URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace Comments URL: https://news.ycombinator.com/item?id=51021662 Points: 33 # Comments: 33
 
-Astra Refuses to Write Code
+Show HN: Cubicles
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51004152
-Published: 2026-12-22T09:46:26+00:00
+URL: https://karimmaassen.com/cubicles
+Published: 2026-12-23T11:58:33+00:00
 
-This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working together, this is where we are today. Comments URL: https://news.ycombinator.com/item?id=51004152 Points: 132 # Comments: 58
+A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator.com/item?id=51021826 Points: 17 # Comments: 12
 
-A Little Gift: Inboxctl
+Building a Flying Whale
 Source: Hacker News RSS
 Category: technology
-URL: https://xlii.space/eng/little-gift-inboxctl
-Published: 2026-12-22T10:27:33+00:00
+URL: https://uzupan.com/projects/flying-whale
+Published: 2026-12-23T12:14:13+00:00
 
-Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 46 # Comments: 21
+Article URL: https://uzupan.com/projects/flying-whale/ Comments URL: https://news.ycombinator.com/item?id=51021960 Points: 14 # Comments: 5
 
-Bosch launches official heat pump APIs for local and remote access
+The UK Web Archive: continuing our work behind the scenes
 Source: Hacker News RSS
 Category: technology
-URL: https://developer.bosch-homecomfortgroup.com/
-Published: 2026-12-22T11:36:06+00:00
+URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes
+Published: 2026-12-23T12:33:51+00:00
 
-Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 115 # Comments: 55
+Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 16 # Comments: 1
 
-A Language Model Built by Hand
+Companies Race to Make Their Cochlear Implants Invisible
 Source: Hacker News RSS
 Category: technology
-URL: https://www.vals.ai/research/hand-built-language-model
-Published: 2026-12-22T11:50:33+00:00
+URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
+Published: 2026-12-23T12:36:47+00:00
 
-Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 36 # Comments: 8
+Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 15 # Comments: 2
 
-Linux on Apple Silicon M1-M6
+Undocumented Hacker News Features
 Source: Hacker News RSS
 Category: technology
-URL: https://aurorasilicon.org/
-Published: 2026-12-22T13:38:26+00:00
+URL: https://github.com/minimaxir/hacker-news-undocumented
+Published: 2026-12-23T13:18:34+00:00
 
-Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 25 # Comments: 14
+Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 18 # Comments: 7
