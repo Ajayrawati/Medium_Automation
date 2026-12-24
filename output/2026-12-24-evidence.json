@@ -1,0 +1,81 @@
+{
+  "topic": "News.ycombinator.com Comments Points",
+  "topic_key": "news.ycombinator.com-comments-points",
+  "confidence": 87.46,
+  "score_breakdown": {
+    "source_quality": 65.0,
+    "corroboration": 100.0,
+    "recency": 89.81,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.46,
+  "evidence": [
+    {
+      "title": "Show HN: BUSE \u2013 Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "publisher": "github.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:29.710356+00:00"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "publisher": "www.reddit.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:29.739824+00:00"
+    },
+    {
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "publisher": "uitspraken.rechtspraak.nl",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:30.211884+00:00"
+    },
+    {
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "publisher": "www.thefirewall.eu",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:30.788904+00:00"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publisher": "vectorwire.ai",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:30.972808+00:00"
+    },
+    {
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "publisher": "www.rechtspraak.nl",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-24T13:58:31.244260+00:00"
+    }
+  ]
+}
