@@ -1,0 +1,81 @@
+{
+  "topic": "Points Article Url",
+  "topic_key": "points-article-url",
+  "confidence": 87.33,
+  "score_breakdown": {
+    "source_quality": 65.0,
+    "corroboration": 100.0,
+    "recency": 89.14,
+    "relevance": 100.0,
+    "momentum": 100.0
+  },
+  "final_vote": 97.33,
+  "evidence": [
+    {
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
+      "publisher": "grugbrain.dev",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-25T13:55:19.949886+00:00"
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "publisher": "www.ruby-lang.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": true,
+      "collected_at": "2026-12-25T13:55:20.085946+00:00"
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "publisher": "twitter.com",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-25T13:55:20.274579+00:00"
+    },
+    {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "publisher": "www.science.org",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-25T13:55:20.460430+00:00"
+    },
+    {
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "publisher": "www.perplexity.ai",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "source-summary",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-25T13:55:20.510237+00:00"
+    },
+    {
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "publisher": "yle.fi",
+      "source": "Hacker News RSS",
+      "reliability": 0.65,
+      "corroborated": true,
+      "retrieval_status": "rechecked",
+      "has_code_snippet": false,
+      "collected_at": "2026-12-25T13:55:20.652225+00:00"
+    }
+  ]
+}

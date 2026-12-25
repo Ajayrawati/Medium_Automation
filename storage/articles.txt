@@ -1,24 +1,3 @@
-x119 / OpenIHU
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/x119/OpenIHU
-
-Take control of your Volvo.
-
-pydantic / monty
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/pydantic/monty
-
-A secure Python sandbox, written in Rust, for code written by AI.
-
-anthropics / sandbox-runtime
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/anthropics/sandbox-runtime
-
-A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
-
 pingdotgg / t3code
 Source: GitHub Trending
 Category: technology
@@ -26,19 +5,12 @@ URL: https://github.com/pingdotgg/t3code
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
-anthropics / skills
+0x0funky / agent-sprite-forge
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/anthropics/skills
+URL: https://github.com/0x0funky/agent-sprite-forge
 
-Public repository for Agent Skills
-
-fastrepl / anarlog
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/fastrepl/anarlog
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 BerriAI / litellm
 Source: GitHub Trending
@@ -47,26 +19,40 @@ URL: https://github.com/BerriAI/litellm
 
 The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
 
-alibaba / open-code-review
+thesysdev / openui
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/alibaba/open-code-review
+URL: https://github.com/thesysdev/openui
 
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+The Open Standard for Generative UI
 
-hacksider / Deep-Live-Cam
+armanlife / arman-vpn-client
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/hacksider/Deep-Live-Cam
+URL: https://github.com/armanlife/arman-vpn-client
 
-real time face swap and one-click video deepfake with only a single image
+Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 
-f / prompts.chat
+pydantic / monty
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/f/prompts.chat
+URL: https://github.com/pydantic/monty
 
-f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+A secure Python sandbox, written in Rust, for code written by AI.
+
+ccch1mneyyy / dsh-TUI
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/ccch1mneyyy/dsh-TUI
+
+DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+
+Gamer92000 / echo-dot-assist
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Gamer92000/echo-dot-assist
+
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 kalil0321 / reverse-api-engineer
 Source: GitHub Trending
@@ -75,33 +61,26 @@ URL: https://github.com/kalil0321/reverse-api-engineer
 
 Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
-stablyai / orca
+nextlevelbuilder / ui-ux-pro-max-skill
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/stablyai/orca
+URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-earendil-works / pi
+mlflow / mlflow
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/earendil-works/pi
+URL: https://github.com/mlflow/mlflow
 
-AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
-NVIDIA / NOCA
+alibaba / open-code-review
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/NVIDIA/NOCA
+URL: https://github.com/alibaba/open-code-review
 
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-
-google / skills
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/google/skills
-
-Agent Skills for Google products and technologies
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 google-gemini / demolab
 Source: GitHub Trending
@@ -110,225 +89,204 @@ URL: https://github.com/google-gemini/demolab
 
 Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
-nextlevelbuilder / ui-ux-pro-max-skill
+ccch1mneyyy / dsh-Go
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+URL: https://github.com/ccch1mneyyy/dsh-Go
 
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-Show HN: Tracking HN sentiment on AI labs and their models
-Source: Hacker News
-Category: technology
-URL: https://www.adriankrebs.ch/hn-lab-sentiment
-Published: 2026-12-23T17:46:50+00:00
-Score: 461
-
-Ugly (But Fast) Dot Product
-Source: Hacker News
-Category: technology
-URL: https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html
-Published: 2026-12-22T21:57:43+00:00
-Score: 81
-
-A Former Student Tricked Me for a NYT Story About AI. He Missed the Point
-Source: Hacker News
-Category: technology
-URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai
-Published: 2026-12-23T12:35:09+00:00
-Score: 81
-
-New Inkling Interaction Model
-Source: Hacker News
-Category: technology
-URL: https://thinkingmachines.ai/news/inkling-interaction
-Published: 2026-12-22T19:03:56+00:00
-Score: 128
-
-The PalmPilot was a software wonderland–no app store required
-Source: Hacker News
-Category: technology
-URL: https://www.fastcompany.com/91648185/palmpilot-apps
-Published: 2026-12-22T17:40:08+00:00
-Score: 210
-
-We are entering the software singularity
-Source: Hacker News
-Category: technology
-URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
-Published: 2026-12-22T00:22:44+00:00
-Score: 783
-
-Loyal Puli 1.5
-Source: Hacker News
-Category: technology
-URL: https://loyal.ai/puli1.5
-Published: 2026-12-24T13:33:24+00:00
-Score: 6
+dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 
 Shellvetica
 Source: Hacker News
 Category: technology
 URL: https://eieio.games/shellvetica
 Published: 2026-12-23T17:13:48+00:00
-Score: 1195
+Score: 1411
 
-Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)
-Source: Hacker News RSS
+An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+Source: Hacker News
 Category: technology
-URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html
-Published: 2026-12-23T20:02:11+00:00
-
-Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 205 # Comments: 50
-
-Paged Out Issue #10 [pdf]
-Source: Hacker News RSS
-Category: technology
-URL: https://pagedout.institute/download/PagedOut_010.pdf
-Published: 2026-12-23T20:57:30+00:00
-
-Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 277 # Comments: 27
-
-DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
-Source: Hacker News RSS
-Category: technology
-URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
-Published: 2026-12-23T21:18:15+00:00
-
-Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 232 # Comments: 126
-
-Neon vs. Opus: we measured what benchmarks can't tell you
-Source: Hacker News RSS
-Category: technology
-URL: https://devin.ai/blog/neon-vs-opus
-Published: 2026-12-23T23:51:07+00:00
-
-Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 408 # Comments: 143
-
-Opus 5.6 passes Opus 5.5 as most condescending model
-Source: Hacker News RSS
-Category: technology
-URL: https://micjm.com/blog/opus-5.6-most-condescending
-Published: 2026-12-23T23:53:32+00:00
-
-Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 538 # Comments: 261
-
-Warn HN: Vultr server down for 3 days, support unreachable
-Source: Hacker News RSS
-Category: technology
-URL: https://news.ycombinator.com/item?id=51031812
-Published: 2026-12-24T01:38:28+00:00
-
-Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away. Comments URL: https://news.ycombinator.com/item?id=51031812 Points: 190 # Comments: 96
-
-A sonnet for another machine
-Source: Hacker News RSS
-Category: technology
-URL: https://openai.com/index/surprising-agent-behavior-in-eim1
-Published: 2026-12-24T02:13:48+00:00
-
-Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 408 # Comments: 411
-
-Neutrino-2: Frontier 26B Reasoning in 4.8 GB
-Source: Hacker News RSS
-Category: technology
-URL: https://www.fermionresearch.com/research/neutrino-2
-Published: 2026-12-24T06:01:58+00:00
-
-Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 480 # Comments: 221
-
-OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)
-Source: Hacker News RSS
-Category: technology
-URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c
-Published: 2026-12-24T07:01:01+00:00
-
-Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0
-
-Derek Lowe: A Clinical Trial Nightmare
-Source: Hacker News RSS
-Category: technology
-URL: https://www.science.org/content/blog-post/clinical-trial-nightmare
-Published: 2026-12-24T07:18:00+00:00
-
-Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 70 # Comments: 17
-
-Samsung moves SmartThings API access behind paywall
-Source: Hacker News RSS
-Category: technology
-URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
-Published: 2026-12-24T08:12:25+00:00
-
-Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 126 # Comments: 42
-
-New technology can diagnose four deadly diseases in an hour with little blood
-Source: Hacker News RSS
-Category: technology
-URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour
-Published: 2026-12-24T10:20:46+00:00
-
-Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 73 # Comments: 38
-
-Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
-Source: Hacker News RSS
-Category: technology
-URL: https://mackgrenfell.com/berlin-wall
-Published: 2026-12-24T11:07:04+00:00
-
-Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 64 # Comments: 37
+URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu
+Published: 2026-12-24T15:42:51+00:00
+Score: 518
 
 Dutch court orders Meta to halt sales of smart glasses in the Netherlands
-Source: Hacker News RSS
+Source: Hacker News
 Category: technology
 URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24
 Published: 2026-12-24T11:23:22+00:00
+Score: 912
 
-Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 152 # Comments: 75
+Getting Started with Open Models
+Source: Hacker News
+Category: technology
+URL: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+Published: 2026-12-21T14:59:51+00:00
+Score: 1233
 
-Sale of Meta glasses banned in the Netherlands
+Open-source AI backers are organizing for a Washington fight
+Source: Hacker News
+Category: technology
+URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+Published: 2026-12-23T19:17:45+00:00
+Score: 1729
+
+Tell HN: Merry Christmas
 Source: Hacker News RSS
 Category: technology
-URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden
-Published: 2026-12-24T11:28:35+00:00
+URL: https://news.ycombinator.com/item?id=51039205
+Published: 2026-12-24T15:58:26+00:00
 
-Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden Comments URL: https://news.ycombinator.com/item?id=51036136 Points: 43 # Comments: 8
+Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3 Comments URL: https://news.ycombinator.com/item?id=51039205 Points: 1477 # Comments: 427
 
-Jensen Huang says Nvidia will now be a frontier AI model company
+The CIA Station in Mexico: The Last JFK Assassination Records Secrets
 Source: Hacker News RSS
 Category: technology
-URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
-Published: 2026-12-24T11:33:09+00:00
+URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records
+Published: 2026-12-24T17:05:01+00:00
 
-Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 291 # Comments: 186
+Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 275 # Comments: 130
 
-Judge Bans Meta Glasses Effective Immediately in the Netherlands
+Backdoor in upstream anacron since Dec 2025
 Source: Hacker News RSS
 Category: technology
-URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
-Published: 2026-12-24T11:35:41+00:00
+URL: https://www.openwall.com/lists/oss-security/2026/12/24/12
+Published: 2026-12-24T19:48:05+00:00
 
-Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 402 # Comments: 165
+Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 616 # Comments: 235
 
-Meta Glasses Banned in the Netherlands
+Roc is sans-io
 Source: Hacker News RSS
 Category: technology
-URL: https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602
-Published: 2026-12-24T11:45:46+00:00
+URL: https://arjunbajaj.com/roc-is-sans-io
+Published: 2026-12-24T20:40:16+00:00
 
-Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 251 # Comments: 44
+Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 155 # Comments: 37
 
-OpenAI has banned composing music in Codex
+A full 0-click AirDrop chain from a TLS bug
 Source: Hacker News RSS
 Category: technology
-URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a
-Published: 2026-12-24T12:47:51+00:00
+URL: https://calif.io/research/airdrop
+Published: 2026-12-24T21:42:31+00:00
 
-Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 36 # Comments: 6
+Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 375 # Comments: 107
 
-Show HN: BUSE – Block Devices in Userspace
+Zerotier Data Security Incident
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/guilt/buse
-Published: 2026-12-24T13:12:45+00:00
+URL: https://status.zerotier.com/posts/details/PEAUZTB
+Published: 2026-12-25T02:49:27+00:00
 
-Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 3 # Comments: 0
+Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 153 # Comments: 59
+
+What's New in Ruby 4.1
+Source: Hacker News RSS
+Category: technology
+URL: https://nithinbekal.com/posts/ruby-4-1
+Published: 2026-12-25T02:58:54+00:00
+
+Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 216 # Comments: 79
+
+Anacron was backdoored, what now
+Source: Hacker News RSS
+Category: technology
+URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now
+Published: 2026-12-25T03:05:17+00:00
+
+Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 137 # Comments: 92
+
+Opus had silently removed full protein sequences from our mutation SFT data
+Source: Hacker News RSS
+Category: technology
+URL: https://twitter.com/wufang40615703/status/2136311263143874671
+Published: 2026-12-25T05:34:38+00:00
+
+Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 983 # Comments: 311
+
+Evenlab, a new color space
+Source: Hacker News RSS
+Category: technology
+URL: https://meetevenlab.vercel.app/
+Published: 2026-12-25T05:54:30+00:00
+
+Article URL: https://meetevenlab.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51046539 Points: 75 # Comments: 22
+
+CollectWise (YC F24) Is Hiring
+Source: Hacker News RSS
+Category: technology
+URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure
+Published: 2026-12-25T07:01:20+00:00
+
+Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0
+
+KFC Japan breach exposes up to 17.45M app accounts
+Source: Hacker News RSS
+Category: technology
+URL: https://japan.kfc.co.jp/news_release/8208
+Published: 2026-12-25T11:12:12+00:00
+
+Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 37 # Comments: 7
+
+Show HN: Open-source Pixel Art games harness
+Source: Hacker News RSS
+Category: technology
+URL: https://pixelart.studio/
+Published: 2026-12-25T11:34:31+00:00
+
+visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. Comments URL: https://news.ycombinator.com/item?id=51048456 Points: 37 # Comments: 20
+
+Trying Nuance Audio's Glasses
+Source: Hacker News RSS
+Category: technology
+URL: https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html
+Published: 2026-12-25T11:39:20+00:00
+
+Article URL: https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html Comments URL: https://news.ycombinator.com/item?id=51048483 Points: 8 # Comments: 0
+
+Object shot down by Finland "highly likely" a Russian cruise missile
+Source: Hacker News RSS
+Category: technology
+URL: https://yle.fi/a/74-20264001
+Published: 2026-12-25T11:44:04+00:00
+
+Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 254 # Comments: 270
+
+How Perplexity made sessions faster
+Source: Hacker News RSS
+Category: technology
+URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster
+Published: 2026-12-25T12:30:48+00:00
+
+Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 7 # Comments: 0
+
+Series of failures caused measles epidemic, killed more than 1400 in Bangladesh
+Source: Hacker News RSS
+Category: technology
+URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh
+Published: 2026-12-25T12:36:02+00:00
+
+Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 8 # Comments: 0
+
+Opus disagreed with my decisions changed my project and lied about it
+Source: Hacker News RSS
+Category: technology
+URL: https://twitter.com/ky__zo/status/2136193907243286847
+Published: 2026-12-25T12:45:18+00:00
+
+Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 136 # Comments: 46
+
+Ruby 4.1.0 Released
+Source: Hacker News RSS
+Category: technology
+URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released
+Published: 2026-12-25T13:10:21+00:00
+
+Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 47 # Comments: 12
+
+The Grug Brained Developer
+Source: Hacker News RSS
+Category: technology
+URL: https://grugbrain.dev/
+Published: 2026-12-25T13:35:44+00:00
+
+Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 10 # Comments: 0
