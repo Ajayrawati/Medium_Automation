@@ -1,37 +1,37 @@
-opendatalab / MinerU
+NVIDIA / warp
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/opendatalab/MinerU
+URL: https://github.com/NVIDIA/warp
 
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 
-RxinnotRstar / Rxinns-video-museum
+lusor-ai / lusor
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/RxinnotRstar/Rxinns-video-museum
+URL: https://github.com/lusor-ai/lusor
 
-收录某些奇怪的视频。
+Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 
-meta / astryx
+agegr / pi-web
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/meta/astryx
+URL: https://github.com/agegr/pi-web
 
-An open source design system that's fully customizable and agent ready
+Web UI for the pi coding agent
 
-sergebulaev / linkedin-skills
+HeyPuter / everything
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/sergebulaev/linkedin-skills
+URL: https://github.com/HeyPuter/everything
 
-Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+We're rebuilding and open-sourcing the world’s software from scratch.
 
-future-agi / future-agi
+openai / whisper
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/future-agi/future-agi
+URL: https://github.com/openai/whisper
 
-Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+Robust Speech Recognition via Large-Scale Weak Supervision
 
 google-gemini / demolab
 Source: GitHub Trending
@@ -40,31 +40,12 @@ URL: https://github.com/google-gemini/demolab
 
 Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
-alibaba / open-code-review
+opendatalab / MinerU
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/alibaba/open-code-review
+URL: https://github.com/opendatalab/MinerU
 
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-thesysdev / openui
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/thesysdev/openui
-
-The Open Standard for Generative UI
-
-anthropics / claude-code-action
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/anthropics/claude-code-action
-
-kalil0321 / reverse-api-engineer
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/kalil0321/reverse-api-engineer
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 google / or-tools
 Source: GitHub Trending
@@ -73,12 +54,19 @@ URL: https://github.com/google/or-tools
 
 Google's Operations Research tools:
 
-nextlevelbuilder / ui-ux-pro-max-skill
+sergebulaev / linkedin-skills
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+URL: https://github.com/sergebulaev/linkedin-skills
 
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+
+Panniantong / Agent-Reach
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/Panniantong/Agent-Reach
+
+Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 0x0funky / agent-sprite-forge
 Source: GitHub Trending
@@ -94,190 +82,142 @@ URL: https://github.com/Thysrael/Horizon
 
 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 
-C-Portify: USB-B to USB-C conversion kit
+UK Pirate Radio – Archive of British pirate radio stations
 Source: Hacker News
 Category: technology
-URL: https://github.com/1c3d1v3r/C-Portify
-Published: 2026-12-25T09:12:35+00:00
-Score: 237
+URL: https://ukpirateradio.co.uk/
+Published: 2026-12-26T20:44:20+00:00
+Score: 206
 
-The Grug Brained Developer (2022)
+Revisiting Windows NT circa April 1991
 Source: Hacker News
 Category: technology
-URL: https://grugbrain.dev/
-Published: 2026-12-25T13:35:44+00:00
-Score: 687
+URL: https://www.pcjs.org/blog/2026/12/21
+Published: 2026-12-24T05:09:37+00:00
+Score: 79
 
-A proposal for a new KDE design system
+"I Built a Camera Lens That Works Like the Human Eye" [video]
 Source: Hacker News
 Category: technology
-URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system
-Published: 2026-12-25T04:38:21+00:00
-Score: 272
+URL: https://www.youtube.com/watch?v=C0heNYbhG3s
+Published: 2026-12-23T14:53:05+00:00
+Score: 41
 
-Inference Cooperative
+Pill designed to remove radioactive metals well tolerated in first human trial
 Source: Hacker News
 Category: technology
-URL: https://docs.inference.coop/
-Published: 2026-12-25T15:49:54+00:00
-Score: 392
+URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
+Published: 2026-12-26T00:31:37+00:00
+Score: 331
 
-Leonard Bernstein – What is a Melody? [video]
-Source: Hacker News RSS
+He was one of the World's most wanted men. So he bought a west African country
+Source: Hacker News
 Category: technology
-URL: https://www.youtube.com/watch?v=rytQgMhjh5I
-Published: 2026-12-25T17:44:51+00:00
+URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone
+Published: 2026-12-27T10:48:46+00:00
+Score: 16
 
-Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 142 # Comments: 16
-
-World's largest telescope dome perform its first half-turn
-Source: Hacker News RSS
+WorldFlow – Large-scale Text-to-Video Generation in Representation Space
+Source: Hacker News
 Category: technology
-URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912
-Published: 2026-12-25T17:57:49+00:00
+URL: https://tianxingwu.github.io/pages/WorldFlow
+Published: 2026-12-27T04:36:46+00:00
+Score: 88
 
-Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 136 # Comments: 65
-
-Freenet 1.0
-Source: Hacker News RSS
+Intel GPU D270: Software Ready for Evolving AI Models
+Source: Hacker News
 Category: technology
-URL: https://freenet.org/about/news/freenet-1-0
-Published: 2026-12-25T18:01:56+00:00
+URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
+Published: 2026-12-27T04:46:00+00:00
+Score: 75
 
-Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1235 # Comments: 438
-
-Challenging projects every programmer should try (2019)
-Source: Hacker News RSS
+Full Birch and Swinnerton-Dyer Conjecture
+Source: Hacker News
 Category: technology
-URL: https://austinhenley.com/blog/challengingprojects.html
-Published: 2026-12-25T18:26:27+00:00
+URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
+Published: 2026-12-27T10:10:21+00:00
+Score: 16
 
-Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 220 # Comments: 101
-
-Astronauts conduct Christmas Eve spacewalk to repair ISS
-Source: Hacker News RSS
+Managers, here's why you should still hire human engineers
+Source: Hacker News
 Category: technology
-URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss
-Published: 2026-12-25T18:32:19+00:00
+URL: https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers
+Published: 2026-12-27T12:42:29+00:00
+Score: 16
 
-https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 193 # Comments: 25
-
-Ask HN: What fiction books have you been reading in 2026?
-Source: Hacker News RSS
+Dither is a programming language for creative coding
+Source: Hacker News
 Category: technology
-URL: https://news.ycombinator.com/item?id=51053147
-Published: 2026-12-25T19:53:20+00:00
+URL: https://dither-lang.netlify.app/
+Published: 2026-12-27T03:57:34+00:00
+Score: 121
 
-Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. Comments URL: https://news.ycombinator.com/item?id=51053147 Points: 479 # Comments: 724
-
-I Built a Ruby Compiler
-Source: Hacker News RSS
+Neural nets, fluids and splats on a 1988 console [video]
+Source: Hacker News
 Category: technology
-URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2
-Published: 2026-12-25T20:05:39+00:00
+URL: https://twitter.com/gandamu_ml/status/2136341459129565560
+Published: 2026-12-26T16:54:35+00:00
+Score: 4
 
-Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 167 # Comments: 96
-
-Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
-Source: Hacker News RSS
+You Can't Force People to Fix Things: An Interview with Colin Percival
+Source: Hacker News
 Category: technology
-URL: https://github.com/daedlock/hyperbox
-Published: 2026-12-25T20:26:59+00:00
+URL: https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap
+Published: 2026-12-24T09:07:27+00:00
+Score: 89
 
-Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 199 # Comments: 127
-
-End of an Era
-Source: Hacker News RSS
+Meta-review identifies what works and what doesn't, to reduce crime and violence
+Source: Hacker News
 Category: technology
-URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
-Published: 2026-12-25T21:29:57+00:00
+URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and
+Published: 2026-12-27T03:47:52+00:00
+Score: 126
 
-Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 576 # Comments: 502
-
-150 Years of the Telephone
-Source: Hacker News RSS
+Japan's word of the year is 'gyurareru', a term for losing your job to AI
+Source: Hacker News
 Category: technology
-URL: https://spectrum.ieee.org/ieee-150-years-telephone
-Published: 2026-12-25T22:34:07+00:00
+URL: https://www.nippon.com/en/articles/-/58275
+Published: 2026-12-27T09:16:39+00:00
+Score: 199
 
-Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 113 # Comments: 35
-
-Thin NbP wires outperform copper in computer chips
-Source: Hacker News RSS
+I spent 4 days trying to fake a human mouse
+Source: Hacker News
 Category: technology
-URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips
-Published: 2026-12-26T00:39:14+00:00
+URL: https://sylvestre.dev/blog/human-mouse-movement
+Published: 2026-12-24T10:27:21+00:00
+Score: 68
 
-Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 102 # Comments: 63
-
-In-browser STM32 bare metal Arduino-like IDE
-Source: Hacker News RSS
+Filling arbitrary shapes with non-overlapping procedural floral patterns
+Source: Hacker News
 Category: technology
-URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide
-Published: 2026-12-26T01:53:14+00:00
+URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview
+Published: 2026-12-26T20:01:22+00:00
+Score: 398
 
-Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 57 # Comments: 8
-
-Abandonment of safe medical advice by LLMs under patient resistance
-Source: Hacker News RSS
+Frontier AI arrives in laptop-sized open models approximately 11 months later
+Source: Hacker News
 Category: technology
-URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
-Published: 2026-12-26T06:21:09+00:00
+URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+Published: 2026-12-26T16:19:19+00:00
+Score: 1090
 
-Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 98 # Comments: 107
-
-Bookworm is a 3D PDF reader
-Source: Hacker News RSS
+Dav1d 1.6.0 Concorde
+Source: Hacker News
 Category: technology
-URL: https://github.com/resarytrew/bookworm
-Published: 2026-12-26T06:32:15+00:00
+URL: https://jbkempf.com/blog/2026/dav1d-1.6.0
+Published: 2026-12-27T06:48:48+00:00
+Score: 176
 
-Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 45 # Comments: 10
-
-Happy Eyeballs v3 in Firefox
-Source: Hacker News RSS
+Asahi Linux Progress Linux 7.4
+Source: Hacker News
 Category: technology
-URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00
-Published: 2026-12-26T06:49:32+00:00
+URL: https://asahilinux.org/2026/12/progress-report-7-4
+Published: 2026-12-27T10:13:54+00:00
+Score: 126
 
-Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 95 # Comments: 48
-
-SonicBoom-v0.2.0, Vulkan and compacted SBoM
-Source: Hacker News RSS
+New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+Source: Hacker News
 Category: technology
-URL: https://hardenedvault.com/articles/sonicboom-v0-2-0
-Published: 2026-12-26T07:02:46+00:00
-
-Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 35 # Comments: 0
-
-Glibc cbrt is not monotonic
-Source: Hacker News RSS
-Category: technology
-URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic
-Published: 2026-12-26T08:55:13+00:00
-
-Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 15 # Comments: 1
-
-Show HN: Touch screens for Home Assistant – esphome / lvgl
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/MaxGramser/homeassistant_espscreen
-Published: 2026-12-26T10:26:18+00:00
-
-Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 79 # Comments: 14
-
-London's facial recognition cameras blur the lines between security and privacy
-Source: Hacker News RSS
-Category: technology
-URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr
-Published: 2026-12-26T11:10:31+00:00
-
-Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 60 # Comments: 37
-
-9 Mothers (YC P26) Is Hiring in Austin, TX
-Source: Hacker News RSS
-Category: technology
-URL: https://9mothers.com/careers
-Published: 2026-12-26T12:00:09+00:00
-
-Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0
+URL: https://eprint.iacr.org/2026/3595
+Published: 2026-12-27T11:10:56+00:00
+Score: 142
