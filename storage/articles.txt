@@ -1,3 +1,10 @@
+togg53192-cmd / jailbreaks
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/togg53192-cmd/jailbreaks
+
+LIST OF ALL MY JAILBREAKS
+
 NousResearch / hermes-agent
 Source: GitHub Trending
 Category: technology
@@ -5,33 +12,54 @@ URL: https://github.com/NousResearch/hermes-agent
 
 The agent that grows with you
 
-HeyPuter / everything
+yushui2022 / Moltskin-Browser
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/HeyPuter/everything
+URL: https://github.com/yushui2022/Moltskin-Browser
 
-We're rebuilding and open-sourcing the world’s software from scratch.
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 
-pbakaus / impeccable
+physicsdolphin / nv-uefi-unlocker
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/pbakaus/impeccable
+URL: https://github.com/physicsdolphin/nv-uefi-unlocker
 
-The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
-mattpocock / skills
+obra / superpowers
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/mattpocock/skills
+URL: https://github.com/obra/superpowers
 
-Skills for Real Engineers. Straight from my .agents directory.
+An agentic skills framework & software development methodology that works.
 
-Panniantong / Agent-Reach
+firecrawl / firecrawl
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/Panniantong/Agent-Reach
+URL: https://github.com/firecrawl/firecrawl
 
-Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+opendatalab / MinerU
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/opendatalab/MinerU
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+coreyhaines31 / marketingskills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/coreyhaines31/marketingskills
+
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+
+thisnick / agent-wechat
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/thisnick/agent-wechat
+
+Paused. Updates: thisnick.me/updates
 
 infiniflow / ragflow
 Source: GitHub Trending
@@ -40,33 +68,33 @@ URL: https://github.com/infiniflow/ragflow
 
 RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
-shinyobjectz / raea
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/shinyobjectz/raea
-
-Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
-
-thisnick / agent-wechat
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/thisnick/agent-wechat
-
-Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-
-Thysrael / Horizon
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/Thysrael/Horizon
-
-📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-
 BitterSecurity / Decepticon
 Source: GitHub Trending
 Category: technology
 URL: https://github.com/BitterSecurity/Decepticon
 
 Autonomous Hacking Agent for Red Team
+
+pbakaus / impeccable
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/pbakaus/impeccable
+
+The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+
+OpenBMB / VoxCPM
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/OpenBMB/VoxCPM
+
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+
+mattpocock / skills
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/mattpocock/skills
+
+Skills for Real Engineers. Straight from my .agents directory.
 
 0x0funky / agent-sprite-forge
 Source: GitHub Trending
@@ -75,197 +103,218 @@ URL: https://github.com/0x0funky/agent-sprite-forge
 
 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
-Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work
+cursor / plugins
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/cursor/plugins
+
+Cursor plugin specification and official plugins
+
+Unauthorized exfiltration from a testing environment
 Source: Hacker News
-Category: technology
-URL: https://iamtechartist.com/medical-imaging
-Published: 2026-12-28T10:18:12+00:00
-Score: 71
-
-Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?
-Source: Hacker News
-Category: technology
-URL: https://news.ycombinator.com/item?id=51104172
-Published: 2026-12-29T14:28:09+00:00
-Score: 5
-
-ReBIOS: Get legacy BIOS back on UEFI-only systems
-Source: Hacker News
-Category: technology
-URL: https://github.com/ReBIOS-Project/ReBIOS
-Published: 2026-12-25T06:22:06+00:00
-Score: 59
-
-Claymation with Three.js
-Source: Hacker News
-Category: technology
-URL: https://github.com/fournarin/claymation
-Published: 2026-12-28T16:52:49+00:00
-Score: 927
-
-Taming Reward Seeking in Inkling 2 Small and Mini
-Source: Hacker News
-Category: technology
-URL: https://thinkingmachines.ai/blog/taming-reward-seeking
-Published: 2026-12-26T17:03:18+00:00
-Score: 75
-
-Mosquito biting preferences at a large music festival
-Source: Hacker News RSS
-Category: technology
-URL: https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014875
-Published: 2026-12-28T19:36:56+00:00
-
-Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 228 # Comments: 131
-
-What will enter the public domain in 2027?
-Source: Hacker News RSS
-Category: technology
-URL: https://publicdomainreview.org/features/entering-the-public-domain/2027
-Published: 2026-12-28T19:39:32+00:00
-
-Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 539 # Comments: 197
-
-The Mind of a DeepSeek Engineer
-Source: Hacker News RSS
-Category: technology
-URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-Published: 2026-12-28T19:51:59+00:00
-
-Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 777 # Comments: 364
-
-Linux man-pages are no longer maintained due to lack of funding
-Source: Hacker News RSS
-Category: technology
-URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan
-Published: 2026-12-28T20:16:25+00:00
-
-Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 930 # Comments: 411
-
-Time to DeClaude
-Source: Hacker News RSS
-Category: technology
-URL: https://de-claude.net/
-Published: 2026-12-28T20:36:07+00:00
-
-Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1903 # Comments: 475
-
-Check if Claude Desktop's hidden device check ran on your computer
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/LayoutXML/Umber-Finch-check
-Published: 2026-12-28T20:36:56+00:00
-
-Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1058 # Comments: 352
-
-The recovery of the Morris Worm's original source code, after 38 years
-Source: Hacker News RSS
-Category: technology
-URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
-Published: 2026-12-28T22:13:22+00:00
-
-Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 301 # Comments: 59
-
-Humane
-Source: Hacker News RSS
-Category: technology
-URL: https://www.yanirnulman.com/humane
-Published: 2026-12-29T01:13:50+00:00
-
-Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 293 # Comments: 110
-
-Removing a fraud prevention test from Claude
-Source: Hacker News RSS
-Category: technology
-URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-Published: 2026-12-29T01:18:53+00:00
-
-Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 918 # Comments: 654
-
-OpenRouter for Uncensored Models
-Source: Hacker News RSS
-Category: technology
-URL: https://openuncensored.com/
-Published: 2026-12-29T01:30:04+00:00
-
-Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 527 # Comments: 179
-
-Gratitude in the Time of Private Equity
-Source: Hacker News RSS
-Category: technology
-URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity
-Published: 2026-12-29T03:48:08+00:00
-
-Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 136 # Comments: 60
-
-32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/JacksonDam/32Silicon
-Published: 2026-12-29T05:21:30+00:00
-
-Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 57 # Comments: 19
-
-rm -rf /usr (2011)
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
-Published: 2026-12-29T05:28:12+00:00
-
-Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 133 # Comments: 65
-
-Those times the US military tried to shoot down the planet Venus
-Source: Hacker News RSS
-Category: technology
-URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html
-Published: 2026-12-29T10:54:19+00:00
-
-Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 152 # Comments: 43
-
-Anthropic removes Claude feature that silently scanned your devices
-Source: Hacker News RSS
-Category: technology
-URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
-Published: 2026-12-29T11:12:53+00:00
-
-Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 288 # Comments: 103
-
-Sony updates PlayStation privacy policy with AI rules users can't opt out of
-Source: Hacker News RSS
-Category: technology
-URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
-Published: 2026-12-29T11:37:46+00:00
-
-Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 358 # Comments: 202
-
-Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/constantterm/gln
-Published: 2026-12-29T11:58:22+00:00
-
-Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 80 # Comments: 43
-
-Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.
-Source: Hacker News RSS
-Category: technology
-URL: https://github.com/constantterm/gln/tree/main
-Published: 2026-12-29T13:22:29+00:00
-
-Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 61 # Comments: 7
-
-Google says attacker copied Gemini 4 Hydrogen and Carbon code
-Source: Hacker News RSS
 Category: technology
 URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment
 Published: 2026-12-29T14:16:35+00:00
+Score: 1711
 
-Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 199 # Comments: 106
+Ttf.wtf – Lying with Ligatures
+Source: Hacker News
+Category: technology
+URL: https://ttf.wtf/
+Published: 2026-12-27T13:18:52+00:00
+Score: 74
 
-Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model
+1700 rave tapes from 1988-1995 uploaded to Internet Archive
+Source: Hacker News
+Category: technology
+URL: https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
+Published: 2026-12-28T21:12:02+00:00
+Score: 234
+
+ARMing Java: digging into an obscure hardware JVM
+Source: Hacker News
+Category: technology
+URL: https://fractalfir.github.io/generated_html/jazelle.html
+Published: 2026-12-27T17:39:29+00:00
+Score: 63
+
+A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank
+Source: Hacker News
+Category: technology
+URL: https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
+Published: 2026-12-27T20:21:44+00:00
+Score: 21
+
+Why is it so hard to buy things that work? (2022)
+Source: Hacker News
+Category: technology
+URL: https://danluu.com/nothing-works
+Published: 2026-12-29T11:16:11+00:00
+Score: 89
+
+Ask HN: Is requiring Full Disk Access for a coding test normal now?
+Source: Hacker News
+Category: technology
+URL: https://news.ycombinator.com/item?id=51090202
+Published: 2026-12-28T16:44:20+00:00
+Score: 581
+
+Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM
 Source: Hacker News RSS
 Category: technology
-URL: https://kantiai.com/
-Published: 2026-12-29T14:34:56+00:00
+URL: https://john-leitch.github.io/win31.html
+Published: 2026-12-29T15:16:26+00:00
 
-Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. You can try both models on our website (processes the audio on your own device, no telemetry). This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days! We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead! Github: https://github.com/kantiai/kanti-tts Hugging Face: https://huggingface.co/kantiml/kanti-tiny Comments URL: https://news.ycombinator.com/item?id=51104266 Points: 4 # Comments: 0
+This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL: https://news.ycombinator.com/item?id=51104864 Points: 226 # Comments: 102
+
+The next wave of software innovation will come from removing layers
+Source: Hacker News RSS
+Category: technology
+URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+Published: 2026-12-29T15:33:56+00:00
+
+Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 338 # Comments: 212
+
+Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+Source: Hacker News RSS
+Category: technology
+URL: https://github.com/simeronAI/marlin
+Published: 2026-12-29T15:45:09+00:00
+
+Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 561 # Comments: 141
+
+Small, quirky, needy: building language models from scratch [video]
+Source: Hacker News RSS
+Category: technology
+URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
+Published: 2026-12-29T16:30:26+00:00
+
+Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 285 # Comments: 39
+
+Europe's Electricity, Live
+Source: Hacker News RSS
+Category: technology
+URL: https://380kv.eu/
+Published: 2026-12-29T16:56:17+00:00
+
+Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 815 # Comments: 375
+
+Japan engineer behind QR code drew inspiration from Go board games with father
+Source: Hacker News RSS
+Category: technology
+URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
+Published: 2026-12-29T17:06:32+00:00
+
+Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 354 # Comments: 55
+
+Troomi: “Military-grade security” for kids, zero-grade security in practice
+Source: Hacker News RSS
+Category: technology
+URL: https://pentester.ca/blog/troomi
+Published: 2026-12-29T19:11:52+00:00
+
+Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 241 # Comments: 81
+
+We have forgotten that privacy is a means, not a goal [video]
+Source: Hacker News RSS
+Category: technology
+URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
+Published: 2026-12-29T19:14:09+00:00
+
+Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 240 # Comments: 147
+
+A 26-year-old glibc bug that gives you root without a password
+Source: Hacker News RSS
+Category: technology
+URL: https://wakefield.co/research/glibc-local-privilege-escalation
+Published: 2026-12-29T20:01:30+00:00
+
+Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1233 # Comments: 545
+
+ConfusedTCP: Linux remote kernel memory corruption on default configuration
+Source: Hacker News RSS
+Category: technology
+URL: https://www.openwall.com/lists/oss-security/2026/12/29/9
+Published: 2026-12-29T20:17:47+00:00
+
+Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 265 # Comments: 43
+
+Ask HN: Best short but information dense books?
+Source: Hacker News RSS
+Category: technology
+URL: https://news.ycombinator.com/item?id=51109767
+Published: 2026-12-29T20:50:58+00:00
+
+For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 679 # Comments: 454
+
+String operations are evil
+Source: Hacker News RSS
+Category: technology
+URL: https://boppreh.com/strings
+Published: 2026-12-29T21:29:12+00:00
+
+Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 215 # Comments: 109
+
+Why is everyone making the same game?
+Source: Hacker News RSS
+Category: technology
+URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game
+Published: 2026-12-29T22:09:08+00:00
+
+Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 632 # Comments: 438
+
+Happy 17th Birthday to Krebsonsecurity.com
+Source: Hacker News RSS
+Category: technology
+URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com
+Published: 2026-12-29T23:33:38+00:00
+
+Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 320 # Comments: 28
+
+Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+Source: Hacker News RSS
+Category: technology
+URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+Published: 2026-12-30T04:39:27+00:00
+
+Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 840 # Comments: 328
+
+Beating Super Mario Bros. In Under 1 Minute
+Source: Hacker News RSS
+Category: technology
+URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros
+Published: 2026-12-30T05:06:33+00:00
+
+Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/ Comments URL: https://news.ycombinator.com/item?id=51114644 Points: 82 # Comments: 41
+
+Beating Neural Nets with Code
+Source: Hacker News RSS
+Category: technology
+URL: https://trinkle23897.github.io/beating-neural-nets
+Published: 2026-12-30T06:35:19+00:00
+
+Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 180 # Comments: 65
+
+A fast, formally verified, and trustworthy Wasm compiler
+Source: Hacker News RSS
+Category: technology
+URL: https://arxiv.org/abs/2612.42643
+Published: 2026-12-30T07:55:12+00:00
+
+Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 124 # Comments: 41
+
+Show HN: Websites that closed for the holidays for security reasons
+Source: Hacker News RSS
+Category: technology
+URL: https://www.adriankrebs.ch/blog/holiday-shutdowns
+Published: 2026-12-30T10:37:45+00:00
+
+Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 143 # Comments: 83
+
+Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]
+Source: Hacker News RSS
+Category: technology
+URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color
+Published: 2026-12-30T13:37:33+00:00
+
+Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 5 # Comments: 1
