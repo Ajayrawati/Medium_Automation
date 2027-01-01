@@ -1,23 +1,16 @@
-OpenBMB / MiniCPM-o
+DavidHDev / react-bits
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/OpenBMB/MiniCPM-o
+URL: https://github.com/DavidHDev/react-bits
 
-See, listen, and speak while thinking and acting.
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 
-physicsdolphin / nv-uefi-unlocker
+NVIDIA / SkillEvaluator
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/physicsdolphin/nv-uefi-unlocker
+URL: https://github.com/NVIDIA/SkillEvaluator
 
-UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
-
-bytedance / deer-flow
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/bytedance/deer-flow
-
-An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
 
 hatchet-dev / hatchet
 Source: GitHub Trending
@@ -26,19 +19,33 @@ URL: https://github.com/hatchet-dev/hatchet
 
 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
 
-shinyobjectz / raea
+huggingface / speech-to-speech
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/shinyobjectz/raea
+URL: https://github.com/huggingface/speech-to-speech
 
-Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+Build voice agents with open-source models
 
-firecrawl / firecrawl
+unslothai / unsloth
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/firecrawl/firecrawl
+URL: https://github.com/unslothai/unsloth
 
-Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+LadybirdBrowser / ladybird
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/LadybirdBrowser/ladybird
+
+Truly independent web browser
+
+google / osv-scanner
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/google/osv-scanner
+
+Vulnerability scanner written in Go which uses the data provided by https://osv.dev
 
 soxoj / maigret
 Source: GitHub Trending
@@ -47,19 +54,40 @@ URL: https://github.com/soxoj/maigret
 
 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
-opendatalab / MinerU
-Source: GitHub Trending
-Category: technology
-URL: https://github.com/opendatalab/MinerU
-
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-
 KeygraphHQ / shannon
 Source: GitHub Trending
 Category: technology
 URL: https://github.com/KeygraphHQ/shannon
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+OpenBMB / MiniCPM-o
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/OpenBMB/MiniCPM-o
+
+See, listen, and speak while thinking and acting.
+
+AlexsJones / llmfit
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/AlexsJones/llmfit
+
+Hundreds of models & providers. One command to find what runs on your hardware.
+
+t8y2 / motty
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/t8y2/motty
+
+SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+
+firecrawl / firecrawl
+Source: GitHub Trending
+Category: technology
+URL: https://github.com/firecrawl/firecrawl
+
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 mattpocock / skills
 Source: GitHub Trending
@@ -68,197 +96,204 @@ URL: https://github.com/mattpocock/skills
 
 Skills for Real Engineers. Straight from my .agents directory.
 
-0x0funky / agent-sprite-forge
+physicsdolphin / nv-uefi-unlocker
 Source: GitHub Trending
 Category: technology
-URL: https://github.com/0x0funky/agent-sprite-forge
+URL: https://github.com/physicsdolphin/nv-uefi-unlocker
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
-Shrooms.md – recreational drugs for your agent
+Espix: A small Unix-like operating system for the ESP32
 Source: Hacker News
 Category: technology
-URL: https://github.com/xraymemory/shrooms.md
-Published: 2026-12-30T16:34:35+00:00
-Score: 647
+URL: https://github.com/RoanBrand/espix
+Published: 2026-12-31T05:17:39+00:00
+Score: 114
 
-Nice Plaintext Formats
+Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor
 Source: Hacker News
 Category: technology
-URL: https://aartaka.me/plaintext-formats.html
-Published: 2026-12-29T15:18:35+00:00
-Score: 5
+URL: https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html
+Published: 2026-12-30T12:55:45+00:00
+Score: 7
 
-Dark Magic with Matrix
+Another jaguar spotted in Arizona, raising hope for species in US
 Source: Hacker News
 Category: technology
-URL: https://www.nijho.lt/post/dark-magic-with-matrix
-Published: 2026-12-29T20:35:44+00:00
-Score: 38
+URL: https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91
+Published: 2026-12-30T04:35:53+00:00
+Score: 121
 
-Ladybird is now available for Windows
+40C3: The (Esperanto) ET-SoC-1 talk [video]
 Source: Hacker News
 Category: technology
-URL: https://ladybird.org/posts/windows-alpha
-Published: 2026-12-30T16:50:14+00:00
-Score: 1232
+URL: https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk
+Published: 2026-12-28T23:34:29+00:00
+Score: 12
 
-Down the USB-C rabbit hole
+Lisp Interpreter in SQL (2025)
+Source: Hacker News
+Category: technology
+URL: https://explainextended.com/2025/12/31/happy-new-year-17
+Published: 2026-12-30T05:17:55+00:00
+Score: 32
+
+River-1-Base: 2.66T-parameter open-weight model
 Source: Hacker News RSS
 Category: technology
-URL: https://chuck.is/usb-c
-Published: 2026-12-30T17:21:28+00:00
+URL: https://river.ai/river-1-base
+Published: 2026-12-31T18:35:42+00:00
 
-Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 476 # Comments: 277
+https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 949 # Comments: 245
 
-Cryptographic Algorithm Transitions
+Bliss lies on the other side of boredom
 Source: Hacker News RSS
 Category: technology
-URL: https://csrc.nist.gov/projects/crypto-transitions
-Published: 2026-12-30T22:47:32+00:00
+URL: https://www.henrikkarlsson.xyz/p/boredom
+Published: 2026-12-31T18:36:08+00:00
 
-https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 641 # Comments: 392
+Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 197 # Comments: 39
 
-Computer, Please
+Optimus Gen 3 plays soccer [video]
 Source: Hacker News RSS
 Category: technology
-URL: https://computerplease.dev/
-Published: 2026-12-31T01:19:32+00:00
+URL: https://www.youtube.com/watch?v=QdqXwaX1sqg
+Published: 2026-12-31T19:00:02+00:00
 
-Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 283 # Comments: 89
+https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 214 # Comments: 291
 
-WhatsApp's metadata collection undermines end-to-end encryption
+The Last Shelf – A Project to Decentralize Anna's Archive
 Source: Hacker News RSS
 Category: technology
-URL: https://symbolic.software/blog/2026-12-30-whatsapp
-Published: 2026-12-31T06:05:35+00:00
+URL: https://thelastshelf.org/
+Published: 2026-12-31T19:19:02+00:00
 
-Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 355 # Comments: 125
+Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 798 # Comments: 169
 
-Chromium, The open-source web browser Google Chrome is built from, is in F-Droid
+Humans will walk on the Moon again before HS2 is finished
 Source: Hacker News RSS
 Category: technology
-URL: https://f-droid.org/packages/org.chromium.chrome.fdroid
-Published: 2026-12-31T07:49:12+00:00
+URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished
+Published: 2026-12-31T19:26:24+00:00
 
-Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 140 # Comments: 44
+Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 136 # Comments: 196
 
-Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+Grok 5
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/sunmodza/picgrep
-Published: 2026-12-31T07:55:34+00:00
+URL: https://spacexsi.com/news/grok-5
+Published: 2026-12-31T20:43:39+00:00
 
-Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 109 # Comments: 23
+Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1112 # Comments: 769
 
-California outlaws free AI tools that won't tag your pictures
+Squid reveal a different evolutionary route to complex nervous systems
 Source: Hacker News RSS
 Category: technology
-URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging
-Published: 2026-12-31T08:00:01+00:00
+URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow
+Published: 2026-12-31T21:37:17+00:00
 
-Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 156 # Comments: 57
+Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 144 # Comments: 24
 
-Claude Sift Beacon Evidence
+Ask HN: Good alternatives to Claude?
 Source: Hacker News RSS
 Category: technology
-URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
-Published: 2026-12-31T08:50:46+00:00
+URL: https://news.ycombinator.com/item?id=51139409
+Published: 2026-12-31T22:05:00+00:00
 
-Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 783 # Comments: 295
+OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for "safety" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? Comments URL: https://news.ycombinator.com/item?id=51139409 Points: 458 # Comments: 282
 
-Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate
+Open Problems in History
 Source: Hacker News RSS
 Category: technology
-URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
-Published: 2026-12-31T09:16:33+00:00
+URL: https://historyproblems.com/about
+Published: 2026-12-31T22:28:34+00:00
 
-Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 313 # Comments: 338
+The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 199 # Comments: 53
 
-ARTEX attacks and how to stop them
+Tell HN: Opus 5.5 is aggressively checking licenses
 Source: Hacker News RSS
 Category: technology
-URL: https://stopartex.com/ttps
-Published: 2026-12-31T09:42:04+00:00
+URL: https://news.ycombinator.com/item?id=51139671
+Published: 2026-12-31T22:33:02+00:00
 
-Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 87 # Comments: 59
+Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. Comments URL: https://news.ycombinator.com/item?id=51139671 Points: 785 # Comments: 564
 
-2027 inflation comes early: Gemini Flash API prices double Jan 1
+Keeping SSH keys off my laptop
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51130664
-Published: 2026-12-31T09:58:59+00:00
+URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop
+Published: 2027-01-01T01:13:03+00:00
 
-Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models. Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent. Flash-Lite is spared, for now. https://ai.google.dev/gemini-api/docs/pricing Happy New Year. Comments URL: https://news.ycombinator.com/item?id=51130664 Points: 51 # Comments: 17
+Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 175 # Comments: 82
 
-Tell HN: Happy New Year
+The Joy of Kintsugi
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51130763
-Published: 2026-12-31T10:11:24+00:00
+URL: https://www.autodidacts.io/the-joy-of-kintsugi
+Published: 2027-01-01T04:28:53+00:00
 
-from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 322 # Comments: 123
+Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 100 # Comments: 28
 
-I just stole $960 from the lemmy.1095.me spambots
+Dow dumped record amount of likely cancer-causing toxin into Mississippi River
 Source: Hacker News RSS
 Category: technology
-URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636
-Published: 2026-12-31T11:11:00+00:00
+URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana
+Published: 2027-01-01T05:54:22+00:00
 
-Article URL: https://fedia.io/m/fediverse@lemmy.world/t/4716636 Comments URL: https://news.ycombinator.com/item?id=51131263 Points: 129 # Comments: 15
+Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 355 # Comments: 106
 
-Performance Prompts
+Codex Desktop sends raw Git diffs to analytics with analytics disabled
 Source: Hacker News RSS
 Category: technology
-URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
-Published: 2026-12-31T12:15:39+00:00
+URL: https://github.com/openai/codex/issues/71902
+Published: 2027-01-01T07:21:10+00:00
 
-Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 74 # Comments: 10
+Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 744 # Comments: 169
 
-Please Do Not Install Code Generated by LLMs into GNU Packages
+A toy phone sold on Amazon had a hidden program in it to check in and send texts
 Source: Hacker News RSS
 Category: technology
-URL: https://www.gnu.org/philosophy/tentative-no-llm-code.html
-Published: 2026-12-31T12:16:33+00:00
+URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
+Published: 2027-01-01T08:13:18+00:00
 
-Article URL: https://www.gnu.org/philosophy/tentative-no-llm-code.html Comments URL: https://news.ycombinator.com/item?id=51131794 Points: 63 # Comments: 37
+Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 194 # Comments: 60
 
-4chan has now banned real pornography site-wide
+Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
 Source: Hacker News RSS
 Category: technology
-URL: https://news.ycombinator.com/item?id=51131916
-Published: 2026-12-31T12:31:39+00:00
+URL: https://github.com/ianchitdas/Cadence
+Published: 2027-01-01T10:46:35+00:00
 
-Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., "deepfakes"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all "real" sexually explicit content from the site. You can help by reporting such content. Comments URL: https://news.ycombinator.com/item?id=51131916 Points: 131 # Comments: 140
+Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 35 # Comments: 13
 
-Goodbye EC-256
+Tell HN: You can't ever change your Anthropic email
 Source: Hacker News RSS
 Category: technology
-URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256
-Published: 2026-12-31T12:59:39+00:00
+URL: https://news.ycombinator.com/item?id=51145835
+Published: 2027-01-01T12:02:37+00:00
 
-Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 3 # Comments: 0
+I am sure this "isn't news" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says "By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one". I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > "It's not possible to change the email address associated with your Claude account at this time." Comments URL: https://news.ycombinator.com/item?id=51145835 Points: 168 # Comments: 102
 
-Maybe We're All a Bit Liable?
+How not to release historic source code (2024)
 Source: Hacker News RSS
 Category: technology
-URL: https://leejo.github.io/2026/12/31/liability
-Published: 2026-12-31T13:07:42+00:00
+URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code
+Published: 2027-01-01T12:23:28+00:00
 
-Article URL: https://leejo.github.io/2026/12/31/liability/ Comments URL: https://news.ycombinator.com/item?id=51132243 Points: 8 # Comments: 0
+Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 47 # Comments: 12
 
-Kimi 3.2 Flash (332B)
+localhost has automatic subdomains
 Source: Hacker News RSS
 Category: technology
-URL: https://twitter.com/casper_hansen_/status/2138353458055131327
-Published: 2026-12-31T13:13:51+00:00
+URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost
+Published: 2027-01-01T12:46:10+00:00
 
-Article URL: https://twitter.com/casper_hansen_/status/2138353458055131327 Comments URL: https://news.ycombinator.com/item?id=51132311 Points: 25 # Comments: 3
+Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 214 # Comments: 50
 
-9,502 programming languages in one self-reproducing loop
+My ears are getting worse and disk space is getting more expensive
 Source: Hacker News RSS
 Category: technology
-URL: https://ghuntley.com/quine
-Published: 2026-12-31T13:55:13+00:00
+URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive
+Published: 2027-01-01T12:56:14+00:00
 
-Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 33 # Comments: 23
+Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/ Comments URL: https://news.ycombinator.com/item?id=51146258 Points: 7 # Comments: 0
